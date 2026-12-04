@@ -11,7 +11,7 @@ export const metadata = {
   openGraph: {
     title: 'Daniel Assayag · Product Manager',
     description:
-      "J'automatise les tâches opérationnelles de HomeExchange.",
+      "Je conçois des outils internes qui font disparaître le travail manuel du service client de HomeExchange, et des agents IA qui accélèrent le travail de l’équipe produit.",
     type: 'profile',
     locale: 'fr_FR',
     alternateLocale: 'en_US',
@@ -24,7 +24,7 @@ export default function Home() {
     <Page navLabel="Navigation principale" footer={FOOTER_HOME} path="/">
 
       <Intro>
-        <h1 className="ton-nom">J'automatise les tâches opérationnelles de <span className="nom">HomeExchange</span>.</h1>
+        <h1 className="ton-nom">Je conçois des outils internes qui font disparaître le travail manuel du service client de <span className="nom">HomeExchange</span>, et des agents IA qui accélèrent le travail de l’équipe produit.</h1>
         <CvLine>
           <a href="/Daniel_Assayag_CV_fr.pdf">Télécharger le CV (PDF)</a>
           <a href="/fr/cv">CV complet en ligne</a>

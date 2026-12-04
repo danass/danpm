@@ -43,38 +43,41 @@
           {
             "title": "Refonte de l'outil interne du service client",
             "achievements": [
-              "<b>Remplacement page par page</b> de l'outil des ~200 agents, sans bloquer leur travail, avec des agents recrutés comme bêta-testeurs : satisfaction de <b>6,2 à 8,3/10</b>, bugs signalés de <b>35 par mois à 2 au plus</b>, <b>26 fonctionnalités</b> demandées livrées en trois mois avec cinq développeurs."
+              "<b>Outil des ~200 agents remplacé page par page</b>, sans coupure : satisfaction de <b>6,2 à 8,3/10</b>.",
+              "<b>Bugs signalés par les agents</b> ramenés de <b>35 par mois à 2 au plus</b>.",
+              "<b>Entretiens et enquêtes auprès des agents</b> : <b>26 fonctionnalités</b> livrées en trois mois, avec cinq développeurs."
             ]
           },
           {
             "title": "Supprimer le travail manuel du service client",
             "achievements": [
-              "<b>Fraude.</b> Quand un agent signale un fraudeur, l'outil prévient en quelques secondes les membres en contact avec lui, bloque son compte et retire ses annonces. Mise en production une semaine avant la plus grosse vague de fraude de l'année. Messages d'alerte écrits à la main de <b>1 900 à ~55 par mois</b>, <b>plus de 800 heures</b> rendues aux agents en 2026.",
-              "<b>Système anti-fraude</b> déplacé vers la nouvelle base de données pendant qu'il tournait, <b>sans coupure de service</b>.",
-              "<b>Caution.</b> Les agents la prélèvent à la main dans les consoles de paiement (Stripe, PayPal) et la notent dans un tableur. Elle se prélèvera depuis l'outil interne, par les seules personnes autorisées, avec une trace, et fonctionnera avec Klarna. J'ai conçu le parcours, les écrans et le stockage des données, et aligné paiement, finance et service client. Livraison début 2027.",
-              "<b>Remboursement d'abonnement.</b> Le temps annoncé était de 5 minutes. Je l'ai mesuré ticket par ticket : <b>9 minutes</b>, ~376 cas par mois, <b>87 % exécutés par cinq personnes</b>. Un seul bouton rembourse, coupe l'abonnement, reprend les points et répond au membre, réservé aux personnes autorisées. En cours de livraison.",
-              "<b>Annulation par l'hôte.</b> J'ai conçu la recherche : règles de la garantie (50 km par la route, équipements couverts), hôtes ayant mis à jour leur calendrier récemment, classement selon la disponibilité sur les dates annulées, 6 fois moins d'appels aux calendriers. L'agent écrit jusqu'à 50 hôtes au nom de HomeExchange, au lieu d'écrire un par un depuis le compte du membre. Objectif : <b>~2 500 heures par an</b> sur ~11 000 dossiers.",
-              "<b>Clubs.</b> J'ai trouvé pourquoi on ne pouvait plus rejoindre un club (inscription et connexion sur deux domaines) et fait reconstruire le parcours ; le marketing gère désormais ses clubs sans les développeurs. Session avec toutes les équipes, conclue par une décision : pas de refonte cette année, des itérations courtes.",
-              "<b>Litiges.</b> Reprise de l'outil de gestion des litiges à la fin du contrat du prestataire qui l'avait développé : suivi mensuel, arbitrage des demandes, passage en maintenance. Un dossier se crée automatiquement quand un hôte annule.",
-              "<b>Droits d'accès.</b> Dans l'outil, tout agent pouvait tout faire (<b>4 actions protégées sur une soixantaine</b>). Objectif : réserver chaque action sensible (entrer dans le compte d'un membre, rembourser, prélever une caution) aux bons profils et l'enregistrer dans une base interne que j'ai défendue, sur laquelle reposent aussi caution et remboursements. Cadrage RGPD avec un cabinet spécialisé."
+              "<b>Anti-fraude automatisé</b> (alerte des membres, blocage, retrait des annonces), en production une semaine avant la plus grosse vague de l'année : <b>800+ heures</b> rendues aux agents en 2026.",
+              "<b>Alertes écrites à la main</b> ramenées de <b>1 900 à ~55 par mois</b>.",
+              "<b>Système anti-fraude migré</b> vers la nouvelle base de données, <b>sans coupure de service</b>.",
+              "<b>Remboursement en une action</b> au lieu de cinq étapes manuelles. Temps réel mesuré : <b>9 min</b> par dossier, pas 5. En cours de livraison.",
+              "<b>Caution prélevée depuis l'outil interne</b>, plus à la main dans Stripe, PayPal et un tableur : parcours, données, alignement paiement et finance. Début 2027.",
+              "<b>Recherche de remplacement</b> après annulation de l'hôte : règles de la garantie, hôtes actifs, classement par disponibilité, envoi groupé. Objectif <b>~2 500 h/an</b>.",
+              "<b>Clubs</b> : bug d'adhésion diagnostiqué, parcours reconstruit, marketing autonome, gouvernance tranchée avec toutes les équipes.",
+              "<b>Litiges</b> : outil repris d'un prestataire externe, dossier créé automatiquement à l'annulation par l'hôte.",
+              "<b>Droits d'accès</b> : un droit par action sensible, tracé, là où 4 actions sur ~60 étaient protégées. Cadrage RGPD avec un cabinet spécialisé."
             ]
           },
           {
             "title": "Outils IA pour l'équipe produit",
             "achievements": [
-              "<b>Agents IA (Claude Code)</b>, un par étape du travail produit (cadrage, spécification, ticket, plan de mesure, relecture du code), qui rédigent chaque semaine le compte-rendu de ce que l'équipe a livré à partir des conversations, des tickets, du code et des réunions.",
-              "<b>Un ticket marqué pour l'IA</b> déclenche un agent qui écrit le code et le soumet aux développeurs.",
-              "<b>Outil que j'ai codé pour créer un compte de test complet</b> (inscription, logement, abonnement, échange) en <b>15 secondes au lieu de cinq minutes d'actions manuelles</b>. En cours : des tests pilotés par l'IA, qui créent les comptes et déroulent les scénarios seuls.",
-              "<b>Prototype qui pré-remplit une annonce</b> à partir des photos et vidéos du logement.",
-              "<b>Formulaire Slack</b> pour que les 200 agents signalent un bug : <b>55 signalements, 43 corrigés</b>."
+              "<b>Agents IA (Claude Code)</b>, un par étape du travail produit, qui rédigent le compte-rendu hebdomadaire de l'équipe.",
+              "<b>Ticket marqué pour l'IA</b> : un agent écrit le code et le soumet aux développeurs.",
+              "<b>Compte de test complet en 15 s</b> au lieu de cinq minutes d'actions manuelles. Tests pilotés par l'IA en cours.",
+              "<b>Prototype</b> qui pré-remplit une annonce à partir de photos et de vidéos.",
+              "<b>Formulaire Slack de signalement de bugs</b> : 55 remontés, 43 corrigés."
             ]
           },
           {
             "title": "Product Manager de Collection (maisons d'exception)",
             "achievements": [
-              "<b>Refonte de la page d'accueil Collection</b>, avec des catégories créées à partir de l'analyse des photos des maisons (vue exceptionnelle, piscine à débordement…) : maisons affichées de <b>2 500 à plus de 20 000</b>.",
-              "<b>Refonte du parcours de candidature</b> des propriétaires (sauvegarde, suivi, éligibilité vérifiée automatiquement, essai gratuit), sur ~200 candidatures par mois.",
-              "<b>Règles de classement des résultats de recherche</b> : maisons Collection d'abord, puis maisons éligibles sans abonnement, puis essai gratuit. Essai de 15 jours mis en place avec les équipes paiement et comptes utilisateurs, quatre développeurs et un autre PM."
+              "<b>Page d'accueil Collection refondue</b> : maisons affichées de <b>2 500 à 20 000+</b>, catégories tirées de l'analyse des photos.",
+              "<b>Parcours de candidature refondu</b> (sauvegarde, suivi, éligibilité automatique, essai gratuit), ~200 candidatures par mois.",
+              "<b>Règles de classement des résultats</b> et essai gratuit de 15 jours, avec les équipes paiement et comptes."
             ]
           }
         ]
@@ -289,38 +292,41 @@
           {
             "title": "Rebuilding the customer support internal tool",
             "achievements": [
-              "<b>Replaced page by page</b> the tool used by ~200 agents, without blocking their work, with agents recruited as beta testers: satisfaction up from <b>6.2 to 8.3/10</b>, reported bugs down from <b>35 a month to 2 at most</b>, <b>26 requested features</b> shipped in three months with five developers."
+              "<b>Replaced the ~200 agents' tool page by page</b>, with no downtime: satisfaction from <b>6.2 to 8.3/10</b>.",
+              "<b>Bugs reported by agents</b> down from <b>35 a month to 2 at most</b>.",
+              "<b>Interviews and surveys with agents</b>: <b>26 features</b> shipped in three months, with five developers."
             ]
           },
           {
             "title": "Removing manual work from customer support",
             "achievements": [
-              "<b>Fraud.</b> When an agent flags a fraudster, the tool warns the members in contact with them within seconds, blocks the account and takes the listings down. Released one week before the biggest fraud wave of the year. Hand-written alert messages down from <b>1,900 to ~55 a month</b>, <b>over 800 hours</b> returned to agents in 2026.",
-              "<b>Anti-fraud system</b> moved to the new database while it was running, <b>with no service interruption</b>.",
-              "<b>Security deposit.</b> Agents charge it by hand in the payment consoles (Stripe, PayPal) and log it in a spreadsheet. It will be charged from the internal tool, only by authorized people, with a record of every charge, and will also work with Klarna. I designed the flow and the screens, defined where the data is stored and aligned the payment, finance and customer support teams. Shipping early 2027.",
-              "<b>Subscription refund.</b> The stated time was 5 minutes. I measured it ticket by ticket: <b>9 minutes</b>, ~376 cases a month, <b>87% handled by five people</b>. A single button refunds, ends the subscription, takes back the points and replies to the member, restricted to authorized people. Currently shipping.",
-              "<b>Host cancellation.</b> I designed the search: it applies the guarantee rules (50 km by road, covered amenities), keeps only hosts who recently updated their calendar and ranks homes by availability over the cancelled dates, with 6 times fewer calendar calls. The agent writes to up to 50 hosts under the HomeExchange name, instead of one by one from the member's account. Target: <b>~2,500 hours a year</b> across ~11,000 cases.",
-              "<b>Clubs.</b> I found why members could no longer join a club (sign-up and login on two different domains) and had the flow rebuilt. Marketing now creates and manages its clubs without going through developers. I ran the session with every team, which ended with a decision: no redesign this year, short iterations.",
-              "<b>Disputes.</b> Took over the dispute management tool when the vendor that built it ended its contract: monthly tracking, request arbitration, move to maintenance. A case is created automatically when a host cancels.",
-              "<b>Access rights.</b> In the tool, any agent could do anything: only <b>4 actions out of about sixty</b> were protected. Goal: restrict each sensitive action (entering a member's account, refunding, charging a deposit) to the right profiles and record it, in an internal database I advocated for, which deposits and refunds also rely on. GDPR scoping with a specialist firm."
+              "<b>Automated anti-fraud</b> (member alerts, blocking, listing removal), live one week before the year's biggest wave: <b>800+ hours</b> returned to agents in 2026.",
+              "<b>Hand-written alerts</b> down from <b>1,900 to ~55 a month</b>.",
+              "<b>Anti-fraud system migrated</b> to the new database, <b>with no service interruption</b>.",
+              "<b>One-action refund</b> instead of five manual steps. Real time measured: <b>9 min</b> per case, not 5. Currently shipping.",
+              "<b>Deposit charged from the internal tool</b>, no longer by hand in Stripe, PayPal and a spreadsheet: flow, data, payment and finance alignment. Early 2027.",
+              "<b>Replacement search</b> after a host cancels: guarantee rules, active hosts, ranking by availability, bulk outreach. Target <b>~2,500 h/yr</b>.",
+              "<b>Clubs</b>: joining bug diagnosed, flow rebuilt, marketing self-serve, governance settled with every team.",
+              "<b>Disputes</b>: tool taken over from an external vendor, case created automatically when a host cancels.",
+              "<b>Access rights</b>: one permission per sensitive action, logged, where 4 actions out of ~60 were protected. GDPR scoping with a specialist firm."
             ]
           },
           {
             "title": "AI tools for the product team",
             "achievements": [
-              "<b>AI agents (Claude Code)</b>, one per step of product work (scoping, specification, ticket, measurement plan, code review), which write the weekly report of what the team shipped from conversations, tickets, code and meetings.",
-              "<b>A ticket flagged for AI</b> triggers an agent that writes the code and submits it to the developers.",
-              "<b>A tool I coded to create a complete test account</b> (sign-up, home, subscription, exchange) in <b>15 seconds instead of five minutes of manual steps</b>. In progress: AI-driven tests that create the accounts and run the scenarios on their own.",
-              "<b>Prototype that pre-fills a listing</b> from photos and videos of the home.",
-              "<b>Slack form</b> for the 200 agents to report bugs: <b>55 reports, 43 fixed</b>."
+              "<b>AI agents (Claude Code)</b>, one per step of product work, writing the team's weekly report.",
+              "<b>Ticket flagged for AI</b>: an agent writes the code and submits it to the developers.",
+              "<b>Complete test account in 15 s</b> instead of five minutes of manual steps. AI-driven tests in progress.",
+              "<b>Prototype</b> that pre-fills a listing from photos and videos.",
+              "<b>Slack bug-report form</b>: 55 reported, 43 fixed."
             ]
           },
           {
             "title": "Collection Product Manager (premium homes)",
             "achievements": [
-              "<b>Redesigned the Collection homepage</b>, with categories built from analyzing the homes' photos (exceptional view, infinity pool…): homes displayed up from <b>2,500 to over 20,000</b>.",
-              "<b>Rebuilt the owners' application journey</b> (save, tracking, automatic eligibility check, free trial), across ~200 applications a month.",
-              "<b>Search result ranking rules</b>: Collection homes first, then homes eligible without a subscription, then free trial. 15-day trial set up with the payment and user account teams, four developers and another PM."
+              "<b>Redesigned Collection homepage</b>: homes displayed from <b>2,500 to 20,000+</b>, categories drawn from photo analysis.",
+              "<b>Rebuilt application journey</b> (save, tracking, automatic eligibility, free trial), ~200 applications a month.",
+              "<b>Search result ranking rules</b> and 15-day free trial, with the payment and accounts teams."
             ]
           }
         ]

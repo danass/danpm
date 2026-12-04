@@ -9,7 +9,7 @@ export const metadata = {
   creator: 'Daniel Assayag',
   openGraph: {
     title: 'Daniel Assayag · Product Manager',
-    description: 'I automate the operational tasks of HomeExchange.',
+    description: 'I design internal tools that remove manual work from HomeExchange’s customer support, and AI agents that speed up the product team’s work.',
     type: 'profile',
     locale: 'en_US',
   },
