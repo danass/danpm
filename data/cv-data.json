@@ -32,7 +32,7 @@
     ],
     "profile": {
       "title": "Résumé Professionnel",
-      "description": "J’automatise les tâches opérationnelles des outils internes pour rendre les équipes support plus efficaces."
+      "description": "J’automatise les tâches opérationnelles du back-office et des outils internes pour rendre les équipes support plus efficaces."
     },
     "experience": {
       "title": "Expérience"
@@ -45,53 +45,53 @@
         "location": "Paris",
         "sections": [
           {
-            "title": "Refonte de l'outil interne du service client",
+            "title": "Migration du Back-Office & Modernisation Produit",
             "achievements": [
-              "<b>Migration de l'outil interne du service client</b> sans interruption, portant la satisfaction des agents de <b>6,2 à 8,3/10</b>.",
-              "<b>Stabilisation du nouvel outil</b>, ramenant les signalements d'anomalies de <b>35 par mois à 2 au plus</b>.",
+              "<b>Migration du back-office</b> sans interruption, portant la satisfaction interne des ~200 agents de <b>6,2 à 8,3/10</b>.",
+              "<b>Stabilisation du nouveau back-office</b>, ramenant les signalements d'anomalies de <b>35 par mois à 2 au plus</b>.",
               "<b>Discovery auprès des agents</b> (enquêtes, interviews, matrice de priorisation), débouchant sur <b>26 fonctionnalités</b> livrées en trois mois.",
-              "<b>Création de l'administration des Clubs</b> dans l'outil interne, permettant aux équipes de gérer les clubs <b>sans passer par un développeur</b>.",
               "<b>Accompagnement de cinq développeurs</b> (2 internes, 3 externes), avec un process réduit au daily et à une rétrospective toutes les six semaines."
             ]
           },
           {
-            "title": "Trust & Safety : automatisation de la lutte anti-fraude",
+            "title": "Trust & Safety : automatisation anti-scam & migration vers le Core",
             "achievements": [
               "<b>Automatisation de la chaîne anti-scam</b> (alerte, blocage, retrait des annonces), rendant <b>plus de 800 heures d'agent</b> en 2026, dont 700 sur la vague de mai.",
+              "<b>Extension du marquage des comptes frauduleux</b>, déclencheur de l'automatisation, portant sa couverture de <b>~30 % à ~100 %</b>.",
               "<b>Alerte des membres exposés en quelques secondes</b>, ramenant les messages d'alerte manuels de <b>1 900 à ~55 par mois</b>.",
-              "<b>Traitement automatique des comptes frauduleux</b>, neuf sur dix bloqués <b>sans intervention d'un agent</b>.",
-              "<b>Migration du système anti-fraude</b> de MySQL vers PostgreSQL, menée en production <b>sans interruption de service</b>."
+              "<b>Traitement de ~14 500 scammers</b> depuis la mise en production, dont neuf sur dix sans intervention d'un agent.",
+              "<b>Migration « Scammer-to-Core »</b> du MySQL legacy vers le Core PostgreSQL, menée en production <b>sans interruption de service</b>."
             ]
           },
           {
-            "title": "Litiges & efficacité opérationnelle du support",
+            "title": "Resolution Center & efficacité opérationnelle du support",
             "achievements": [
-              "<b>Reprise en interne de l'outil de gestion des litiges</b> entre membres, jusque-là développé par un prestataire externe.",
-              "<b>Automatisation du remboursement d'adhésion</b> (9 minutes par dossier), rendant <b>plus de 500 heures d'agent par an</b>.",
-              "<b>Refonte de la recherche de remplacement</b> après annulation (multi-filtres, contact en masse au nom de HomeExchange), rendant <b>~2 500 heures d'agent</b> par an sur ~11 000 cas."
+              "<b>Reprise du Resolution Center</b> d'un prestataire externe (litiges, garanties de dépôt, incidents créés à l'annulation par l'hôte), maintenu à un <b>CSAT de 86 %</b>.",
+              "<b>Mesure et spécification du remboursement d'adhésion</b> (9 minutes par dossier), visant <b>plus de mille heures d'agent par an</b>. En cours de livraison.",
+              "<b>Refonte de la recherche de remplacement</b> après annulation (multi-filtres, contact en masse au nom de HomeExchange), visant <b>~2 500 heures d'agent</b> par an sur ~11 000 cas."
             ]
           },
           {
-            "title": "Droits d'accès (RGPD) & outillage IA de l'équipe produit",
+            "title": "Granularité des rôles (RGPD) & Product Ops augmentée par l'IA",
             "achievements": [
-              "<b>Granularité des droits d'accès</b> de l'outil interne, réservant chaque action sensible (blocage d'un compte, connexion au compte d'un membre) aux agents habilités, avec <b>journal de chaque action</b>.",
-              "<b>Prototype de pré-remplissage d'annonces</b> à partir de photos et de vidéos, par sélection automatique des meilleures images.",
-              "<b>Agents IA (Claude Code) pour l'équipe produit</b>, générant les comptes-rendus hebdomadaires et codant directement à partir des tickets."
+              "<b>Granularité des rôles du back-office</b> (rôles Auth0, cadrage RGPD avec un cabinet spécialisé), pour restreindre ~8 500 gestes sensibles par mois ouverts à tous.",
+              "<b>POC de pré-remplissage d'annonces</b> à partir de photos et de vidéos, par extraction et scoring automatiques de keyframes.",
+              "<b>Outillage IA de l'équipe produit</b> : « Product OS » en production et agrégation automatique des comptes-rendus hebdomadaires."
             ]
           },
           {
             "title": "Product Manager de Collection (Maisons d'exception)",
             "achievements": [
-              "<b>Refonte de la page d'accueil Collection</b> (badges, bannières, catégories issues de l'analyse des photos), portant les maisons affichées de <b>2 500 à plus de 20 000</b>.",
-              "<b>Refonte du parcours de candidature</b> (sauvegarde et reprise, suivi de statut, éligibilité automatisée, essai gratuit) sur ~200 candidatures par mois.",
-              "<b>Classement des résultats et essai gratuit de 15 jours</b>, coordonnés avec les équipes Paiement et Comptes, avec quatre développeurs et un autre PM."
+              "<b>Refonte de la homepage Collection</b> (badges, bannières, catégories issues de l'analyse des photos du parc), portant les maisons affichées de <b>2 500 à plus de 20 000</b>.",
+              "<b>Refonte du funnel de candidature</b> (sauvegarde et reprise, suivi de statut, éligibilité automatisée, essai gratuit) sur ~200 candidatures par mois.",
+              "<b>Ranking et essai gratuit de 15 jours</b>, coordonnés avec les squads Paiement et User, avec quatre développeurs et un autre PM."
             ]
           },
           {
             "title": "Product Ops, Opérations & Process",
             "achievements": [
-              "<b>Développement d'un générateur de comptes de test</b>, ramenant la création d'un compte complet de <b>cinq minutes à 15 secondes</b>.",
-              "<b>Formulaire Slack de signalement de bugs relié à Jira</b> pour les ~200 agents, transformant 55 remontées en tickets, dont <b>43 corrigées</b>."
+              "<b>Développement de StagingWizard</b>, ramenant la création d'un compte de test complet de <b>cinq minutes à 15 secondes</b>.",
+              "<b>Formulaire Slack relié à Jira</b> pour les ~200 utilisateurs du back-office, transformant une cinquantaine de remontées en tickets tous traités."
             ]
           }
         ]
@@ -295,7 +295,7 @@
     ],
     "profile": {
       "title": "Professional Summary",
-      "description": "I automate operational tasks in internal tools to make the support teams more efficient."
+      "description": "I automate operational tasks in the back-office and internal tools to make the support teams more efficient."
     },
     "experience": {
       "title": "Experience"
@@ -308,53 +308,53 @@
         "location": "Paris",
         "sections": [
           {
-            "title": "Rebuilding the customer support internal tool",
+            "title": "Back-Office Migration & Product Modernization",
             "achievements": [
-              "<b>Migrated the customer support internal tool</b> with no downtime, raising agent satisfaction from <b>6.2 to 8.3/10</b>.",
-              "<b>Stabilized the new tool</b>, cutting anomaly reports from <b>35 a month to 2 at most</b>.",
+              "<b>Migrated the back-office</b> with no downtime, raising internal satisfaction of ~200 agents from <b>6.2 to 8.3/10</b>.",
+              "<b>Stabilized the new back-office</b>, cutting anomaly reports from <b>35 a month to 2 at most</b>.",
               "<b>Ran discovery with agents</b> (surveys, interviews, prioritization matrix), leading to <b>26 features</b> shipped in three months.",
-              "<b>Built Clubs administration</b> into the internal tool, letting teams manage clubs <b>without going through a developer</b>.",
               "<b>Supported five developers</b> (2 in-house, 3 external), with process cut to a daily and a retrospective every six weeks."
             ]
           },
           {
-            "title": "Trust & Safety: anti-fraud automation",
+            "title": "Trust & Safety: anti-scam automation & migration to Core",
             "achievements": [
               "<b>Automated the anti-scam chain</b> (alert, block, listing removal), returning <b>over 800 agent hours</b> in 2026, 700 of them during the May wave.",
+              "<b>Extended scammer tagging</b>, the automation trigger, raising its coverage from <b>~30% to ~100%</b>.",
               "<b>Alerted exposed members within seconds</b>, cutting manual alert messages from <b>1,900 to ~55 a month</b>.",
-              "<b>Automated handling of fraudulent accounts</b>, nine in ten blocked <b>without an agent stepping in</b>.",
-              "<b>Migrated the anti-fraud system</b> from MySQL to PostgreSQL in production, with <b>zero service interruption</b>."
+              "<b>Handled ~14,500 scammers</b> since release, nine in ten without an agent stepping in.",
+              "<b>Migrated \"Scammer-to-Core\"</b> from legacy MySQL to Core PostgreSQL in production, with <b>zero service interruption</b>."
             ]
           },
           {
-            "title": "Disputes & support operational efficiency",
+            "title": "Resolution Center & support operational efficiency",
             "achievements": [
-              "<b>Brought the member dispute tool in-house</b>, previously built by an external vendor.",
-              "<b>Automated the membership refund</b> (9 minutes per case), saving <b>over 500 agent hours a year</b>.",
-              "<b>Redesigned replacement search</b> after cancellation (multi-filter, bulk outreach under the HomeExchange name), saving <b>~2,500 agent hours</b> a year across ~11,000 cases."
+              "<b>Took over the Resolution Center</b> from an external vendor (disputes, deposit guarantees, incidents created on host cancellation), holding <b>86% CSAT</b>.",
+              "<b>Measured and specified the membership refund</b> (9 minutes per case), targeting <b>over a thousand agent hours a year</b>. Currently shipping.",
+              "<b>Redesigned replacement search</b> after cancellation (multi-filter, bulk outreach under the HomeExchange name), targeting <b>~2,500 agent hours</b> a year across ~11,000 cases."
             ]
           },
           {
-            "title": "Access rights (GDPR) & AI tooling for the product team",
+            "title": "Role granularity (GDPR) & AI-augmented Product Ops",
             "achievements": [
-              "<b>Fine-grained access rights</b> in the internal tool, restricting each sensitive action (blocking an account, logging into a member's account) to authorized agents, with <b>a log of every action</b>.",
-              "<b>Prototype pre-filling listings</b> from photos and videos, by automatically picking the best frames.",
-              "<b>AI agents (Claude Code) for the product team</b>, generating weekly reports and coding straight from tickets."
+              "<b>Back-office role granularity</b> (Auth0 roles, GDPR scoping with a specialist firm), to restrict ~8,500 sensitive actions a month open to everyone.",
+              "<b>Proof of concept pre-filling listings</b> from photos and videos, through automatic keyframe extraction and scoring.",
+              "<b>AI tooling for the product team</b>: a production \"Product OS\" and automatic aggregation of weekly reports."
             ]
           },
           {
             "title": "Collection Product Manager (Premium Homes)",
             "achievements": [
-              "<b>Revamped the Collection homepage</b> (badges, banners, categories built from photo analysis), growing homes displayed from <b>2,500 to over 20,000</b>.",
-              "<b>Rebuilt the application flow</b> (save and resume, status tracking, automated eligibility, free trial) across ~200 applications a month.",
-              "<b>Search ranking and 15-day free trial</b>, coordinated with the Payment and Accounts teams, with four developers and another PM."
+              "<b>Revamped the Collection homepage</b> (badges, banners, categories built from portfolio photo analysis), growing homes displayed from <b>2,500 to over 20,000</b>.",
+              "<b>Rebuilt the application funnel</b> (save and resume, status tracking, automated eligibility, free trial) across ~200 applications a month.",
+              "<b>Ranking and 15-day free trial</b>, coordinated with the Payment and User squads, with four developers and another PM."
             ]
           },
           {
             "title": "Product Ops, Operations & Process",
             "achievements": [
-              "<b>Built a test account generator</b>, cutting creation of a complete test account from <b>five minutes to 15 seconds</b>.",
-              "<b>Slack bug report form wired into Jira</b> for the ~200 agents, turning 55 reports into tickets, <b>43 of them fixed</b>."
+              "<b>Built StagingWizard</b>, cutting creation of a complete test account from <b>five minutes to 15 seconds</b>.",
+              "<b>Slack form wired into Jira</b> for the ~200 back-office users, turning around fifty field reports into tickets, every one handled."
             ]
           }
         ]

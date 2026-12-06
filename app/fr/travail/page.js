@@ -26,7 +26,7 @@ const TOOLS = [
 const FACTS = [
   { label: 'Agents ayant ouvert le back-office sur un mois', value: '213 (518 utilisateurs uniques)' },
   { label: 'Tickets clos sur les projets de la squad (sept. 2025 → juil. 2026)', value: '432' },
-  { label: 'Messages d’alerte scam écrits à la main par les agents, par mois', value: '~1 900 → ~55' },
+  { label: 'Couverture du tag scammer', value: '~30 % → ~100 %' },
   { label: 'Heures d’agent économisées par l’automatisation scam en 2026', value: '~844, dont 722 pendant la vague' },
   { label: 'Messages d’alerte scam envoyés pendant le mois de la vague', value: '~45 000' },
   { label: 'Satisfaction interne du back-office', value: '8,3/10, contre 6,2 avant' },

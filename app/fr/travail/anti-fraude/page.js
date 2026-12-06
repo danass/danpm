@@ -1,6 +1,6 @@
 import StoryPage from '@/app/components/edito/StoryPage'
 import { langMeta } from '@/lib/i18n'
-import { Figure, Figures, Serie, Barres, Parts } from '@/app/components/edito/Charts'
+import { Figure, Figures, Serie, Barres, Cote, Parts } from '@/app/components/edito/Charts'
 
 export const metadata = {
   title: 'Anti-fraude · Daniel Assayag',
@@ -43,7 +43,8 @@ export default function AntiFraude() {
       <p>
         Des fraudeurs contactent nos membres pour les faire payer hors de la plateforme.
         Avant l&rsquo;automatisation, les agents envoyaient environ 1&nbsp;900 messages
-        d&rsquo;alerte par mois, à la main ; le process fraude complet pesait 13&nbsp;000 tickets et
+        d&rsquo;alerte par mois, à la main, et le tag scammer n&rsquo;était posé que sur
+        environ 30 % des cas ; le process fraude complet pesait 13&nbsp;000 tickets et
         3&nbsp;250 heures par an. J&rsquo;ai spécifié l&rsquo;automatisation de la chaîne :
         quand un agent marque un compte comme frauduleux, le système alerte tous les
         membres en contact, bloque le compte, retire ses annonces et invalide ses
@@ -57,6 +58,15 @@ export default function AntiFraude() {
           event={{ x: 0.74, text: 'mise en production, fin avril' }}
           yLabels={[{ x: 0, y: 1900, text: '~1 900 / mois' }, { x: 1, y: 55, text: '~55 / mois', anchor: 'end' }]}
           labels={[{ x: 0, text: 'nov. 2024' }, { x: 1, text: 'sept. 2026' }]}
+        />
+      </Figure>
+
+      <Figure caption="Part des comptes frauduleux qui portent le tag scammer, celui qui déclenche la chaîne." status="mesuré">
+        <Cote
+          ariaLabel="Couverture du tag scammer : environ 30 % avant, environ 100 % après"
+          avant={{ label: 'AVANT', value: 30, text: '~30 %' }}
+          apres={{ label: 'APRÈS', value: 100, text: '~100 %' }}
+          delta="le tag devient le déclencheur"
         />
       </Figure>
 

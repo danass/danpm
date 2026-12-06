@@ -1,5 +1,5 @@
 import StoryPage from '@/app/components/edito/StoryPage'
-import { Figure, Figures, Serie, Barres, Parts } from '@/app/components/edito/Charts'
+import { Figure, Figures, Serie, Barres, Cote, Parts } from '@/app/components/edito/Charts'
 import { langMeta } from '@/lib/i18n'
 
 export const metadata = {
@@ -37,7 +37,8 @@ export default function Fraud() {
     >
       <p>
         Fraudsters contact our members to get them to pay outside the platform. Before
-        the automation, agents sent about 1,900 alert messages a month by hand; the full fraud process came
+        the automation, agents sent about 1,900 alert messages a month by hand, and the
+        scammer tag was applied to only about 30% of cases; the full fraud process came
         to 13,000 tickets and 3,250 hours a year. I specified the automation of the whole
         chain: when an agent flags an account as fraudulent, the system alerts every
         member in contact with it, blocks the account, removes its listings and
@@ -51,6 +52,15 @@ export default function Fraud() {
           event={{ x: 0.74, text: 'release, late April' }}
           yLabels={[{ x: 0, y: 1900, text: '~1,900 / month' }, { x: 1, y: 55, text: '~55 / month', anchor: 'end' }]}
           labels={[{ x: 0, text: 'Nov. 2024' }, { x: 1, text: 'Sept. 2026' }]}
+        />
+      </Figure>
+
+      <Figure caption="Share of fraudulent accounts carrying the scammer tag, the one that triggers the chain." status="measured">
+        <Cote
+          ariaLabel="Scammer tag coverage: about 30% before, about 100% after"
+          avant={{ label: 'BEFORE', value: 30, text: '~30%' }}
+          apres={{ label: 'AFTER', value: 100, text: '~100%' }}
+          delta="the tag becomes the trigger"
         />
       </Figure>
 
