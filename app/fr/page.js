@@ -1,6 +1,7 @@
 import Page, { FOOTER_HOME } from '@/app/components/edito/Page'
 import { Intro, CvLine, Section } from '@/app/components/edito/Blocks'
 import { StoryLinks, Outro } from '@/app/components/edito/Story'
+import { Piliers } from '@/app/components/edito/Maquettes'
 import { STORIES } from '@/data/stories'
 import { langMeta } from '@/lib/i18n'
 
@@ -30,6 +31,8 @@ export default function Home() {
           <a href="/fr/cv">CV complet en ligne</a>
         </CvLine>
       </Intro>
+
+      <Piliers lang="fr" />
 
       <Section id="apercu" eyebrow="Histoires">
         <StoryLinks stories={STORIES} />

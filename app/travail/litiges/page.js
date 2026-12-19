@@ -1,10 +1,11 @@
 import StoryPage from '@/app/components/edito/StoryPage'
+import { AnnulerEchange } from '@/app/components/edito/Maquettes'
 import { langMeta } from '@/lib/i18n'
 
 export const metadata = {
   title: 'Disputes · Daniel Assayag',
   description:
-    "Taking over the HomeExchange Resolution Center, built by an external vendor.",
+    "The HomeExchange Resolution Center: the dispute case opens as soon as a host cancels.",
   ...langMeta('en', '/travail/litiges'),
 }
 
@@ -14,22 +15,21 @@ export default function Disputes() {
       lang="en"
       slug="litiges"
       tag={<>Disputes</>}
-      title={<>Taking over the Resolution Center, built by an external vendor</>}
+      title={<>Opening the dispute case as soon as a host cancels</>}
       stat={{ value: <>86%</>, label: <>member satisfaction on disputes in June</> }}
     >
       <p>
-        The Resolution Center handles disputes and deposit guarantees between members,
-        from the back-office, connected to Zendesk. Its second phase replaced the Google
-        Sheet where incidents used to live: incidents and compensations are managed in
-        the tool, including exchanges with members and the finance team.
+        The Resolution Center handles disputes and deposit guarantees between members. I took over the domain, from its metrics to deciding which requests get built.
       </p>
+
       <p>
-        The tool had been built by an external vendor whose engagement was ending; I took
-        over the domain: monthly metrics, request arbitration, coordinating the end of
-        the contract, moving to maintenance mode. Member satisfaction held at 86% in
-        June, and Resolution Center payouts run at ~230 a month. I also shipped automatic
-        case creation when a host cancels a stay: the support team no longer has to
-        create it by hand.
+        I had automatic case creation shipped for when a host cancels. Support used to create the case by hand.
+      </p>
+
+      <AnnulerEchange lang="en" />
+
+      <p>
+        The tool also replaced the Google Sheet where incidents lived: compensation, exchanges with the member and payout are tracked in the same case.
       </p>
     </StoryPage>
   )

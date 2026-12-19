@@ -1,4 +1,5 @@
 import StoryPage from '@/app/components/edito/StoryPage'
+import { Capacites, Journal } from '@/app/components/edito/Maquettes'
 import { langMeta } from '@/lib/i18n'
 
 export const metadata = {
@@ -13,20 +14,20 @@ export default function AccessGdpr() {
     <StoryPage
       lang="en"
       slug="acces-rgpd"
-      tag={<>Access &amp; GDPR</>}
-      title={<>Bringing order to back-office roles and access</>}
+      tag={<>Access</>}
+      title={<>Knowing who changed what in the back-office</>}
     >
       <p>
-        With a specialist GDPR firm, I moved back-office access control to a role-based
-        model: an account can hold several roles, and the whole authentication chain
-        supports it.
+        With a specialist GDPR firm, I moved the back-office to a role-based model. An account can hold several roles, and the account list was cleaned up.
       </p>
+
+      <Capacites lang="en" />
+
       <p>
-        Rights are set feature by feature: the first sensitive actions are gated in the
-        interface, the rest is specified and in development. Roles are assigned as soon
-        as each agent arrives, and the account list was cleaned up: access for departed
-        contractors removed, a full review sorted by last login.
+        I also designed the change log. After an account takeover or internal misuse, what happened can be reconstructed.
       </p>
+
+      <Journal lang="en" />
     </StoryPage>
   )
 }

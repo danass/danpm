@@ -1,4 +1,5 @@
 import StoryPage from '@/app/components/edito/StoryPage'
+import { Club } from '@/app/components/edito/Maquettes'
 import { langMeta } from '@/lib/i18n'
 
 export const metadata = {
@@ -11,28 +12,24 @@ export const metadata = {
 export default function Clubs() {
   return (
     <StoryPage
+      lang="fr"
       slug="clubs"
       tag={<>Clubs</>}
       title={<>Réparer l&rsquo;adhésion aux clubs, puis outiller leur gestion</>}
-      stat={{ value: <>86</>, label: <>clubs, des centaines de milliers d&rsquo;adhésions en base</> }}
+      stat={{ value: <>11</>, label: <>langues par club, gérées sans développeur</> }}
     >
       <p>
-        HomeExchange héberge des clubs de membres. Un bug empêchait de les rejoindre ;
-        j&rsquo;ai identifié la cause : le cookie d&rsquo;inscription était posé sur un
-        domaine, la connexion se faisait sur un autre, l&rsquo;adhésion ne se finalisait
-        jamais. Nous avons reconstruit le parcours : vérification d&rsquo;éligibilité
-        par email avec un lien à usage unique, connexion, confirmation, points de
-        bienvenue. Les membres peuvent à nouveau rejoindre un club.
+        Un bug empêchait de rejoindre un club. J&rsquo;en ai trouvé la cause : le cookie d&rsquo;inscription était posé sur un domaine, la connexion se faisait sur un autre, et l&rsquo;adhésion ne se terminait jamais. Nous avons reconstruit le parcours autour d&rsquo;un lien à usage unique envoyé par email.
       </p>
+
       <p>
-        En parallèle, nous avons fait de la gestion des clubs un écran du back-office :
-        créer, modifier, traduire en 11 langues, convertir un club en groupe, supprimer
-        avec export des membres. Avant, chaque création de club était une demande faite aux
-        développeurs ; le marketing lance maintenant ses tests de partenariats en
-        autonomie. Sur la gouvernance, j&rsquo;ai préparé et animé une session
-        d&rsquo;alignement réunissant toutes les équipes, conclue par une décision :
-        pas de refonte cette année, des itérations courtes, un nettoyage de la base, et
-        une discovery financée pour la suite.
+        Créer ou modifier un club passait par un développeur, directement dans la base. C&rsquo;est devenu un écran du back-office, et le marketing lance ses partenariats seul.
+      </p>
+
+      <Club lang="fr" />
+
+      <p>
+        Rendre ces données visibles a révélé que deux clubs sur trois n&rsquo;avaient aucun critère d&rsquo;adhésion. J&rsquo;ai réuni toutes les équipes pour trancher : pas de refonte cette année, un nettoyage de la base et des itérations courtes.
       </p>
     </StoryPage>
   )

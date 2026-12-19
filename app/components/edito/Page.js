@@ -4,6 +4,7 @@
 // remplacent pas.
 import '../../editorial.css'
 import '../../variantes.css'
+import '../../doux.css'
 import ContactTrigger from '../EditorialContact'
 import { vc, pageClasses } from './variant'
 import { grotesk } from '../../fonts'
@@ -20,6 +21,7 @@ export function TopNav({ ariaLabel = 'Navigation', variant, lang = 'fr', path, h
       <nav aria-label={ariaLabel}>
         <a href={localize(lang, '/')}>{t.home}</a>
         <a href={localize(lang, '/travail')}>{t.work}</a>
+        <a href={localize(lang, '/parcours')}>{t.about}</a>
         <a href={localize(lang, '/cv')}>{t.cv}</a>
         <a href="#contact">{t.contact}</a>
         {path ? <a href={localize(t.switchLang, path)} hrefLang={t.switchLang} lang={t.switchLang}>{t.switchLabel}</a> : null}

@@ -1,13 +1,14 @@
 import Page from '@/app/components/edito/Page'
 import { Intro, Section } from '@/app/components/edito/Blocks'
 import { StoryLinks, Story, Tools, Facts } from '@/app/components/edito/Story'
+import { Piliers, Trajets } from '@/app/components/edito/Maquettes'
 import { STORIES_EN } from '@/data/stories'
 import { langMeta } from '@/lib/i18n'
 
 export const metadata = {
   title: 'Work · Daniel Assayag',
   description:
-    "Eight stories drawn from my weekly reports at HomeExchange: fraud prevention, back-office rebuild, support automation. And the method.",
+    "Stories drawn from my weekly reports at HomeExchange: fraud prevention, back-office rebuild, support automation. And the method.",
   ...langMeta('en', '/travail'),
 }
 
@@ -24,12 +25,13 @@ const TOOLS = [
 ]
 
 const FACTS = [
+  { label: 'Features shipped in the back-office in 2026', value: '36' },
   { label: 'Agents who opened the back-office in a month', value: '213 (518 unique users)' },
   { label: 'Tickets closed on the squad’s projects (Sept. 2025 → July 2026)', value: '432' },
   { label: 'Scammer tag coverage', value: '~30% → ~100%' },
-  { label: 'Agent hours saved by the scam automation in 2026', value: '~844, 722 of them during the wave' },
+  { label: 'Agent hours saved by the scam automation in 2026', value: '~890, 760 of them during the wave' },
   { label: 'Scam alert messages sent during the month of the wave', value: '~45,000' },
-  { label: 'Internal satisfaction with the back-office', value: '8.3/10, up from 6.2' },
+  { label: 'Internal satisfaction with the back-office', value: '8.5/10, up from 6.2' },
 ]
 
 export default function Work() {
@@ -42,6 +44,11 @@ export default function Work() {
 
       <Section id="travail" eyebrow="Stories">
         <StoryLinks stories={STORIES_EN} lang="en" />
+      </Section>
+
+      <Section id="piliers" eyebrow="Pillars">
+        <Piliers lang="en" />
+        <Trajets lang="en" />
       </Section>
 
       <Section id="methode" eyebrow="Method">
@@ -76,8 +83,8 @@ export default function Work() {
           </p>
           <p>
             I test every shipped ticket on its branch&rsquo;s test environment, with the
-            ticket and the code open side by side, and I describe anomalies down to the
-            timestamp from a screen recording. For numbers, I build my SQL queries on the
+            ticket and the code open side by side, and I describe bugs down to the
+            timestamp from a screen recording. For numbers, I build my SQL queries in Metabase, on the
             tables&rsquo; real schemas, and I only keep a result when two sources agree.
           </p>
           <p>When a task comes up too often, I turn it into a tool:</p>

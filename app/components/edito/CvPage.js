@@ -36,7 +36,7 @@ export default function CvPage({ lang = 'fr' }) {
       <CvHead header={h} summary={cv.profile?.description} lang={lang} />
 
       <Section eyebrow={cv.experience?.title || t.experience}>
-        {(cv.experiences || []).map((exp, i) => <CvExperience exp={exp} key={i} />)}
+        {(cv.experiences || []).map((exp, i) => <CvExperience exp={exp} lang={lang} key={i} />)}
       </Section>
 
       <Section eyebrow={t.skills}>

@@ -1,7 +1,9 @@
 // Les blocs du CV. Les données viennent de data/cv-data.json ; ici on ne fait
 // que les poser, avec le balisage que la feuille de style connaît.
 import ContactTrigger from '../EditorialContact'
-import { UI } from '@/lib/i18n'
+import CvDetail from './CvDetail'
+import { DETAILS } from './cvDetails'
+import { UI, localize } from '@/lib/i18n'
 
 export function CvHead({ header: h, summary, lang = 'fr' }) {
   const t = UI[lang]
@@ -22,17 +24,33 @@ export function CvHead({ header: h, summary, lang = 'fr' }) {
   )
 }
 
-function Achievements({ items, style }) {
+// Une réalisation est une chaîne, ou { text, detail } quand elle ouvre le panneau.
+function Achievement({ a, lang }) {
+  const d = DETAILS[a.detail]
+  const [title, text] = d[lang]
+  return (
+    <li>
+      <CvDetail html={a.text} title={title} href={localize(lang, `/travail/${d.slug}`)} more={UI[lang].readStory} close={UI[lang].close}>
+        <p>{text}</p>
+        {d.V.map((V, i) => <V key={i} lang={lang} />)}
+      </CvDetail>
+    </li>
+  )
+}
+
+function Achievements({ items, style, lang }) {
   return (
     <ul className="cv-ach" style={style}>
       {(items || []).map((a, k) => (
-        <li key={k} dangerouslySetInnerHTML={{ __html: a }} />
+        typeof a === 'string'
+          ? <li key={k} dangerouslySetInnerHTML={{ __html: a }} />
+          : <Achievement key={k} a={a} lang={lang} />
       ))}
     </ul>
   )
 }
 
-export function CvExperience({ exp }) {
+export function CvExperience({ exp, lang = 'fr' }) {
   return (
     <article className="cv-exp">
       <div className="cv-exp-top">
@@ -49,10 +67,10 @@ export function CvExperience({ exp }) {
         ? exp.sections.map((sec, j) => (
             <div className="cv-sub" key={j}>
               <h4>{sec.title}</h4>
-              <Achievements items={sec.achievements} />
+              <Achievements items={sec.achievements} lang={lang} />
             </div>
           ))
-        : <Achievements items={exp.achievements} style={{ marginTop: 14 }} />}
+        : <Achievements items={exp.achievements} lang={lang} style={{ marginTop: 14 }} />}
     </article>
   )
 }

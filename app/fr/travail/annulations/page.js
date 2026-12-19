@@ -1,4 +1,5 @@
 import StoryPage from '@/app/components/edito/StoryPage'
+import { MessageHote, ParcoursAgent, TriHotes } from '@/app/components/edito/Maquettes'
 import { langMeta } from '@/lib/i18n'
 
 export const metadata = {
@@ -11,35 +12,29 @@ export const metadata = {
 export default function Annulations() {
   return (
     <StoryPage
+      lang="fr"
       slug="annulations"
       tag={<>Annulations</>}
       title={<>Automatiser la recherche de remplacement après une annulation</>}
-      stat={{ value: <>~7&nbsp;000 h</>, label: <>de temps agent par an, mesuré (6&nbsp;120 à 8&nbsp;050)</> }}
+      stat={{ value: <>34 min</>, label: <>d&rsquo;agent par cas en moyenne, mesurées dans les outils</> }}
     >
       <p>
-        Quand un hôte annule un séjour, un agent aide le membre à retrouver un logement :
-        il se connecte au compte du membre, refait la recherche et écrit aux hôtes un par
-        un, à sa place. Des dizaines de milliers d&rsquo;annulations d&rsquo;hôte par an, environ
-        11&nbsp;300 cas avec une vraie recherche, 34 minutes de temps agent mesuré par
-        cas. Et la pire note de satisfaction du flux tombe à 58,7 % quand le remplacement
-        proposé est refusé.
+        Quand un hôte annule un séjour, un agent aide le membre à retrouver un logement. Il se connecte à son compte, refait la recherche et écrit aux hôtes un par un, à sa place.
       </p>
+
+      <ParcoursAgent lang="fr" />
+
       <p>
-        J&rsquo;ai chiffré le problème en croisant les données support et les données
-        internes, et identifié le goulot : le nombre d&rsquo;hôtes contactés et la
-        vitesse de la prise de contact. J&rsquo;ai donc spécifié une recherche
-        multi-filtres branchée sur le moteur interne, et des messages envoyés en masse
-        au nom de HomeExchange plutôt qu&rsquo;au nom du membre : aujourd&rsquo;hui,
-        des centaines de milliers de messages par an sont écrits par des agents depuis le compte
-        d&rsquo;un membre. Le dossier d&rsquo;annulation se crée automatiquement ; la
-        recherche de remplacement se lancera depuis ce dossier.
+        Le goulot est le nombre d&rsquo;hôtes contactés et la vitesse du premier contact. J&rsquo;ai conçu avec notre designer une recherche branchée sur le moteur du site, dont l&rsquo;agent règle l&rsquo;ordre.
       </p>
+
+      <TriHotes lang="fr" />
+
       <p>
-        Je co-pilote le sujet avec notre designer, à partir d&rsquo;entretiens menés avec
-        les agents. Automatiser la seule recherche libérerait déjà ~2&nbsp;500 heures par
-        an ; l&rsquo;objectif est la prise de contact par dizaines en une action, sans que
-        personne n&rsquo;ait à entrer dans le compte d&rsquo;un membre.
+        Le message change aussi d&rsquo;auteur. Plus personne n&rsquo;a besoin d&rsquo;entrer dans le compte d&rsquo;un membre pour parler à un hôte.
       </p>
+
+      <MessageHote lang="fr" />
     </StoryPage>
   )
 }

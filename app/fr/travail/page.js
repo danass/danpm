@@ -1,13 +1,14 @@
 import Page from '@/app/components/edito/Page'
 import { Intro, Section } from '@/app/components/edito/Blocks'
 import { StoryLinks, Story, Tools, Facts } from '@/app/components/edito/Story'
+import { Piliers, Trajets } from '@/app/components/edito/Maquettes'
 import { STORIES } from '@/data/stories'
 import { langMeta } from '@/lib/i18n'
 
 export const metadata = {
   title: 'Travail · Daniel Assayag',
   description:
-    "Huit histoires tirées de mes comptes-rendus de semaine chez HomeExchange : anti-fraude, refonte du back-office, automatisation du support. Et la méthode.",
+    "Histoires tirées de mes comptes-rendus de semaine chez HomeExchange : anti-fraude, refonte du back-office, automatisation du support. Et la méthode.",
   ...langMeta('fr', '/travail'),
 }
 
@@ -24,12 +25,13 @@ const TOOLS = [
 ]
 
 const FACTS = [
+  { label: 'Fonctions livrées dans le back-office en 2026', value: '36' },
   { label: 'Agents ayant ouvert le back-office sur un mois', value: '213 (518 utilisateurs uniques)' },
   { label: 'Tickets clos sur les projets de la squad (sept. 2025 → juil. 2026)', value: '432' },
   { label: 'Couverture du tag scammer', value: '~30 % → ~100 %' },
-  { label: 'Heures d’agent économisées par l’automatisation scam en 2026', value: '~844, dont 722 pendant la vague' },
+  { label: 'Heures d’agent économisées par l’automatisation scam en 2026', value: '~890, dont 760 pendant la vague' },
   { label: 'Messages d’alerte scam envoyés pendant le mois de la vague', value: '~45 000' },
-  { label: 'Satisfaction interne du back-office', value: '8,3/10, contre 6,2 avant' },
+  { label: 'Satisfaction interne du back-office', value: '8,5/10, contre 6,2 avant' },
 ]
 
 export default function Travail() {
@@ -42,6 +44,11 @@ export default function Travail() {
 
       <Section id="travail" eyebrow="Histoires">
         <StoryLinks stories={STORIES} />
+      </Section>
+
+      <Section id="piliers" eyebrow="Piliers">
+        <Piliers lang="fr" />
+        <Trajets lang="fr" />
       </Section>
 
       <Section id="methode" eyebrow="Méthode">
@@ -77,9 +84,9 @@ export default function Travail() {
           </p>
           <p>
             Je teste chaque ticket livré sur l&rsquo;environnement de test de sa branche, le
-            ticket et le code ouverts à côté, et je décris les anomalies au timestamp près
+            ticket et le code ouverts à côté, et je décris les bugs au timestamp près
             depuis un enregistrement d&rsquo;écran. Pour les chiffres, je construis mes
-            requêtes SQL sur les schémas réels des tables, et je ne retiens un résultat que
+            requêtes SQL dans Metabase, sur les schémas réels des tables, et je ne retiens un résultat que
             quand deux sources concordent.
           </p>
           <p>Quand un geste revient trop souvent, j&rsquo;en fais un outil :</p>

@@ -1,4 +1,5 @@
 import StoryPage from '@/app/components/edito/StoryPage'
+import { Caution, Remboursement } from '@/app/components/edito/Maquettes'
 import { langMeta } from '@/lib/i18n'
 
 export const metadata = {
@@ -11,28 +12,30 @@ export const metadata = {
 export default function Support() {
   return (
     <StoryPage
+      lang="fr"
       slug="support"
-      tag={<>Support</>}
-      title={<>Ramener un remboursement de neuf minutes à un clic</>}
-      stat={{ value: <>625 h</>, label: <>de travail support par an en jeu sur ce seul geste</> }}
+      tag={<>Paiements</>}
+      title={<>Réunir les cinq étapes d&rsquo;un remboursement en une action</>}
+      stat={{ value: <>9 min</>, label: <>par remboursement d&rsquo;adhésion, mesurées ticket par ticket</> }}
     >
       <p>
-        Rembourser une adhésion demande cinq étapes manuelles : ouvrir la console de
-        paiement, désactiver l&rsquo;abonnement, retirer les points, noter le cas dans un
-        tableur, répondre au ticket. Le temps déclaré était de cinq minutes par cas.
-        Je l&rsquo;ai mesuré, ticket par ticket, sur les traces Zendesk et back-office :
-        neuf minutes en moyenne, ~376 cas par mois, et 87 % des remboursements exécutés
-        par cinq personnes.
+        Rembourser une adhésion demande cinq étapes : ouvrir la console de paiement, désactiver l&rsquo;abonnement, retirer les points, remplir un tableur, répondre au ticket. Les agents déclaraient cinq minutes. J&rsquo;en ai mesuré neuf, sur les traces Zendesk et back-office.
       </p>
+
       <p>
-        J&rsquo;ai chiffré le coût du geste (environ 625 heures par an sur le seul
-        périmètre des remboursements à 14 jours, ~1&nbsp;150 tous motifs confondus), puis
-        spécifié le bouton qui exécute tout en une action : remboursement sur la
-        plateforme de paiement, désactivation de l&rsquo;abonnement, reprise des points,
-        réponse au membre. Seuls les rôles autorisés le verront, et chaque remboursement
-        sera tracé avec son auteur. Les tickets ont été écrits depuis l&rsquo;analyse du
-        code existant ; l&rsquo;endpoint de paiement a été codé en moins d&rsquo;une
-        journée, et la V1 est en cours de livraison.
+        J&rsquo;ai conçu une demande unique qui enchaîne le tout. L&rsquo;agent ne touche jamais à la console de paiement, et rien ne part sans validation.
+      </p>
+
+      <Remboursement lang="fr" />
+
+      <p>
+        La capture de caution suit le même modèle. Une carte peut refuser : l&rsquo;agent relance depuis le back-office.
+      </p>
+
+      <Caution lang="fr" />
+
+      <p>
+        Viennent ensuite les virements SEPA, exécutés depuis le Resolution Center sans ressaisir l&rsquo;IBAN.
       </p>
     </StoryPage>
   )

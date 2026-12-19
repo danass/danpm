@@ -1,35 +1,35 @@
 import StoryPage from '@/app/components/edito/StoryPage'
+import { AnnulerEchange } from '@/app/components/edito/Maquettes'
 import { langMeta } from '@/lib/i18n'
 
 export const metadata = {
   title: 'Litiges · Daniel Assayag',
   description:
-    "Reprendre le Resolution Center HomeExchange, développé par un prestataire externe.",
+    "Le Resolution Center HomeExchange : le dossier de litige s'ouvre dès que l'hôte annule.",
   ...langMeta('fr', '/travail/litiges'),
 }
 
 export default function Litiges() {
   return (
     <StoryPage
+      lang="fr"
       slug="litiges"
       tag={<>Litiges</>}
-      title={<>Reprendre le Resolution Center, développé par un prestataire externe</>}
+      title={<>Ouvrir le dossier de litige dès que l&rsquo;hôte annule</>}
       stat={{ value: <>86 %</>, label: <>de satisfaction membre sur les litiges en juin</> }}
     >
       <p>
-        Le Resolution Center gère les litiges et les garanties de dépôt entre membres,
-        depuis le back-office, connecté à Zendesk. Sa deuxième phase a remplacé le
-        Google Sheet où vivaient les incidents : incidents et compensations se gèrent
-        dans l&rsquo;outil, échanges avec les membres et l&rsquo;équipe finance compris.
+        Le Resolution Center gère les litiges et les garanties de dépôt entre membres. J&rsquo;ai repris le domaine, de ses indicateurs à l&rsquo;arbitrage des demandes.
       </p>
+
       <p>
-        L&rsquo;outil avait été développé par un prestataire externe dont la mission se
-        terminait ; j&rsquo;ai repris le domaine : indicateurs mensuels, arbitrage des
-        demandes, coordination de la fin de contrat, passage en mode maintenance. La
-        satisfaction membre tient à 86 % en juin, et les virements du Resolution Center
-        tournent à ~230 par mois. J&rsquo;ai aussi livré la création automatique
-        d&rsquo;un dossier quand un hôte annule un séjour : l&rsquo;équipe support
-        n&rsquo;a plus à le créer à la main.
+        J&rsquo;ai fait livrer la création automatique du dossier quand un hôte annule. L&rsquo;équipe support le créait à la main.
+      </p>
+
+      <AnnulerEchange lang="fr" />
+
+      <p>
+        L&rsquo;outil a aussi remplacé le Google Sheet où vivaient les incidents : compensation, échanges avec le membre et virement se suivent au même dossier.
       </p>
     </StoryPage>
   )

@@ -1,4 +1,5 @@
 import StoryPage from '@/app/components/edito/StoryPage'
+import { Club } from '@/app/components/edito/Maquettes'
 import { langMeta } from '@/lib/i18n'
 
 export const metadata = {
@@ -15,23 +16,20 @@ export default function Clubs() {
       slug="clubs"
       tag={<>Clubs</>}
       title={<>Fixing club membership, then tooling club management</>}
-      stat={{ value: <>86</>, label: <>clubs, hundreds of thousands of memberships in the database</> }}
+      stat={{ value: <>11</>, label: <>languages per club, managed without a developer</> }}
     >
       <p>
-        HomeExchange hosts member clubs. A bug prevented people from joining them; I
-        found the cause: the sign-up cookie was set on one domain, login happened on
-        another, and the membership never completed. We rebuilt the flow: eligibility
-        check by email with a single-use link, login, confirmation, welcome points.
-        Members can join a club again.
+        A bug prevented members from joining a club. I found the cause: the sign-up cookie was set on one domain, login happened on another, and the membership never completed. We rebuilt the journey around a single-use link sent by email.
       </p>
+
       <p>
-        In parallel, we made club management a back-office screen: create, edit,
-        translate into 11 languages, convert a club into a group, delete with a member
-        export. Before, every new club was a request to the developers; marketing now
-        runs its partnership tests on its own. On governance, I prepared and ran an
-        alignment session with every team, which ended in a decision: no redesign this
-        year, short iterations, a database cleanup, and a funded discovery for what
-        comes next.
+        Creating or editing a club went through a developer, directly in the database. It is now a back-office screen, and marketing launches its partnerships alone.
+      </p>
+
+      <Club lang="en" />
+
+      <p>
+        Making this data visible showed that two clubs in three had no membership criteria. I brought every team together to decide: no redesign this year, a database clean-up and short iterations.
       </p>
     </StoryPage>
   )
