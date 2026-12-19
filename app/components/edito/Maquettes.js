@@ -185,18 +185,18 @@ export function FriseBackOffice({ lang = 'fr' }) {
 export function Piliers({ lang = 'fr' }) {
   const t = tr(lang)
   const D = [
-    [t('Rendu possible', 'Made possible'), t('La fonctionnalité n’existait pas. J’ai permis à l’équipe Member Care de le faire dans l’outil, sans développeur.', 'The feature did not exist. I enabled the Member Care team to do it in the tool, without a developer.'), t('Par exemple : annuler un échange, créer un club', 'For example: cancelling an exchange, setting up a club')],
-    [t('En une fois', 'All at once'), t('J’ai permis à l’équipe de traiter en une fois tous les cas d’un même problème.', 'I enabled the team to handle all the cases of a problem in one go.'), t('Par exemple : écrire à 50 hôtes d’un coup', 'For example: writing to 50 hosts at once')],
-    [t('Automatique', 'Automatic'), t('J’ai créé des mécanismes qui détectent un problème et agissent, sans intervention.', 'I built mechanisms that detect a problem and act on it, with no one stepping in.'), t('Par exemple : prévenir les victimes d’une fraude', 'For example: warning the victims of a fraud')],
+    [t('Rendu possible', 'Made possible'), t('La fonctionnalité n’existait pas. J’ai permis à l’équipe Member Care de le faire dans l’outil, sans développeur.', 'The feature did not exist. I enabled the Member Care team to do it in the tool, without a developer.')],
+    [t('En une fois', 'All at once'), t('J’ai permis à l’équipe de traiter en une fois tous les cas d’un même problème.', 'I enabled the team to handle all the cases of a problem in one go.')],
+    [t('Automatique', 'Automatic'), t('J’ai créé des mécanismes qui détectent un problème et agissent, sans intervention.', 'I built mechanisms that detect a problem and act on it, with no one stepping in.')],
   ]
   return (
     <div className="piliers">
       <div className="pil auto1"><b>{t('Autonomisation', 'Autonomy')}</b></div>
       <div className="pil auto2"><b>{t('Automatisation', 'Automation')}</b></div>
-      {D.map(([a, b, c], i) => (
+      {D.map(([a, b], i) => (
         <div key={i} className={`deg d${i + 1}`}>
           <span className="crans" aria-hidden="true">{[0, 1, 2].map((k) => <i key={k} className={k <= i ? 'on' : ''} />)}</span>
-          <small>{t('Degré', 'Level')} {i + 1}</small><b>{a}</b><span>{b}</span><em>{c}</em>
+          <small>{t('Degré', 'Level')} {i + 1}</small><b>{a}</b><span>{b}</span>
         </div>
       ))}
       <div className="pil secu"><b>{t('Sécurité', 'Security')}</b><span>{t('À chaque degré, l’outil vérifie les droits et trace chaque action, celles du système aussi.', 'At every level, the tool checks rights and logs every action, the system’s too.')}</span></div>
