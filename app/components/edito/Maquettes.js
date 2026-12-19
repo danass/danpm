@@ -185,9 +185,9 @@ export function FriseBackOffice({ lang = 'fr' }) {
 export function Piliers({ lang = 'fr' }) {
   const t = tr(lang)
   const D = [
-    [t('Rendu possible', 'Made possible'), t('La fonctionnalité n’existait pas. J’ai permis à l’équipe Member Care de le faire dans l’outil, sans développeur.', 'The feature did not exist. I enabled the Member Care team to do it in the tool, without a developer.')],
-    [t('En une fois', 'All at once'), t('J’ai permis à l’équipe de traiter en une fois tous les cas d’un même problème.', 'I enabled the team to handle all the cases of a problem in one go.')],
-    [t('Automatique', 'Automatic'), t('J’ai créé des mécanismes qui détectent un problème et agissent, sans intervention.', 'I built mechanisms that detect a problem and act on it, with no one stepping in.')],
+    [t('Rendre possible', 'Make it possible'), t('La fonctionnalité n’existait pas. J’ai permis à l’équipe Member Care de le faire dans l’outil, sans développeur.', 'The feature did not exist. I enabled the Member Care team to do it in the tool, without a developer.')],
+    [t('Traiter en une fois', 'Handle all at once'), t('J’ai permis à l’équipe de traiter en une fois tous les cas d’un même problème.', 'I enabled the team to handle all the cases of a problem in one go.')],
+    [t('Automatiser', 'Automate'), t('J’ai créé des mécanismes qui détectent un problème et agissent, sans intervention.', 'I built mechanisms that detect a problem and act on it, with no one stepping in.')],
   ]
   return (
     <div className="piliers">
