@@ -231,10 +231,10 @@
   .edito .pil { align-self: stretch; padding: 14px 18px; border-radius: var(--R); }
   .edito .pil b { font-size: 17px; font-weight: 600; }
   .edito .auto1 { background: #DFEAF1; } .edito .auto2 { grid-column: span 2; background: #D6EADF; }
-  .edito .secu { grid-column: 1 / -1; display: flex; gap: 6px 22px; align-items: baseline; background: #ECEFEE; }
+  .edito .secu { grid-column: 1 / -1; display: flex; gap: 6px 22px; align-items: baseline; background: #E6E5F4; }
   .edito .deg { display: flex; flex-direction: column; gap: 7px; box-sizing: border-box; min-height: 200px; padding: 18px; border-radius: var(--R); }
   .edito .deg b { font-size: 18px; font-weight: 600; line-height: 1.25; } .edito .deg small { font-size: 14px; }
-  .edito .deg em { margin-top: auto; padding-top: 8px; font-style: normal; font-size: 14px; }
+  .edito .deg em { margin-top: auto; min-height: 2.8em; padding-top: 8px; box-sizing: content-box; font-style: normal; font-size: 14px; }
   .edito .d1 { background: #BFD7E4; } .edito .d2 { min-height: 236px; background: #9FD0B8; } .edito .d3 { min-height: 272px; background: var(--mark); color: #fff; }
   .edito .crans { display: flex; gap: 5px; } .edito .crans i { width: 26px; height: 6px; border-radius: 3px; background: currentColor; opacity: .22; } .edito .crans .on { opacity: 1; }
 
