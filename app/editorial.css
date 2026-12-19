@@ -7,7 +7,7 @@
 
   background: var(--bg);
   color: var(--fg);
-  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: var(--font-texte), -apple-system, 'Helvetica Neue', Arial, sans-serif;
   font-size: 15px;
   line-height: 1.55;
   min-height: 100vh;
@@ -219,7 +219,7 @@
 .edito .modal-panel input,
 .edito .modal-panel textarea {
   display: block; width: 100%; margin-top: 6px; padding: 10px 12px;
-  font: 14px/1.5 -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font: 14px/1.5 var(--font-texte), sans-serif;
   color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 0;
   box-sizing: border-box;
 }
@@ -229,7 +229,7 @@
 .edito .modal-send {
   margin-top: 18px; padding: 11px 20px;
   background: var(--fg); color: var(--bg); border: 2px solid var(--fg); cursor: pointer;
-  font: 700 12px/1 -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font: 700 12px/1 var(--font-texte), sans-serif;
   text-transform: uppercase; letter-spacing: .04em;
 }
 .edito .modal-send:hover { background: var(--bg); color: var(--fg); }
@@ -248,7 +248,9 @@
 @media print {
   .edito .top, .edito .cvline, .edito .no-print, .edito .modal-overlay { display: none !important; }
   .edito .print-only { display: inline; }
-  .edito { font-size: 11.5px; background: #fff; }
+  /* Police système dans le PDF : la police du site, variable, y est incorporée en
+     Type 3, que les logiciels de tri de CV lisent mal. */
+  .edito { font-size: 11.5px; background: #fff; font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif; }
   .edito .page { max-width: 100%; padding: 0; }
   .edito .cv-head { padding: 0; }
   /* PDF du CV : une hiérarchie à quatre niveaux (section, expérience,

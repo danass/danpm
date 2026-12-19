@@ -39,7 +39,7 @@ export default function Work() {
     <Page lang="en" path="/travail">
 
       <Intro>
-        <h1>And day to day, it looks like this.</h1>
+        <h1 className="ton-nom">What I changed for the agents of <span className="nom">HomeExchange</span>.</h1>
       </Intro>
 
       <Section id="travail" eyebrow="Stories">

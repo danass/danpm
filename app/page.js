@@ -37,7 +37,7 @@ export default function Home() {
       <Section id="apercu" eyebrow="Stories">
         <StoryLinks stories={STORIES_EN} lang="en" />
         <CvLine>
-          <a href="/travail">The method and the key figures →</a>
+          <a href="/travail">The method and the key figures</a>
         </CvLine>
       </Section>
 

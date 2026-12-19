@@ -20,7 +20,7 @@ export function Figure({ caption, status, children }) {
       {(caption || status) && (
         <figcaption>
           {caption}
-          {status ? <small> · {status}</small> : null}
+          {status ? <small> ({status})</small> : null}
         </figcaption>
       )}
     </figure>
@@ -128,7 +128,7 @@ export function Cote({ avant, apres, delta, note, ariaLabel }) {
 }
 
 // ── Parts ────────────────────────────────────────────────────────────────
-// total carrés, `filled` pleins. Dix carrés pour « neuf sur dix ».
+// total carrés, `filled` pleins. Dix carrés pour « neuf sur dix ».
 export function Parts({ total = 10, filled, text, sub, ariaLabel }) {
   const size = 34, gap = 8, W = total * (size + gap) - gap, H = size + 58
   return (

@@ -139,3 +139,19 @@ changent qu'avec accord explicite.
 
 Vérification : `python3 ~/.claude/skills/copy-tics/scan.py app/ --prose`
 (ignorer api/migrate, Header.js, Hero.js/CV.js legacy).
+
+## Design (règle du 2026-12-19)
+
+Idée : « aucune lettre ne passe pour une autre ». D'où la police, Atkinson
+Hyperlegible Next (I l 1 et O 0 distincts), pour un site dont l'histoire
+principale est une fraude aux lettres piégées.
+
+- Une seule police à l'écran. Le PDF du CV garde la police système : la
+  variable y est incorporée en Type 3, mal lue par les logiciels de tri.
+- Deux arrondis : `--r` (contrôle) et `--R` (surface). Pas d'ombre sur les
+  cartes : le fond teinté suffit à les détacher.
+- Grands titres en graisse 400. Le gras sert aux valeurs, un seul par puce du CV.
+- Le chiffre d'une histoire est en grand, sans boîte.
+- Pas de flèche décorative dans les liens ; « avant → après » est permis.
+- Titre de page : une phrase qui ne marcherait pas sur un autre site (« Et au
+  quotidien, ça ressemble à ça » a été retiré pour ça).

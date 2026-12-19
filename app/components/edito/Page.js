@@ -7,7 +7,7 @@ import '../../variantes.css'
 import '../../doux.css'
 import ContactTrigger from '../EditorialContact'
 import { vc, pageClasses } from './variant'
-import { grotesk } from '../../fonts'
+import { atkinson, grotesk } from '../../fonts'
 import { UI, localize } from '@/lib/i18n'
 
 // `path` : le chemin de la page sans préfixe de langue, pour le lien vers
@@ -30,7 +30,7 @@ export function TopNav({ ariaLabel = 'Navigation', variant, lang = 'fr', path, h
   )
 }
 
-// `links` : la liste après « Me contacter ». Un objet {href, label, external}
+// `links` : la liste après « Me contacter ». Un objet {href, label, external}
 // devient un lien, une chaîne devient un simple <span>.
 export function SiteFooter({ links, variant, lang = 'fr' }) {
   const cls = vc('', 'footer', variant).trim()
@@ -59,7 +59,7 @@ export const FOOTER_HOME = [
 export default function Page({ navLabel = 'Navigation', footer = FOOTER_SITE, v = {}, lang = 'fr', path, hideName = false, children }) {
   const extra = pageClasses(v)
   const fontVars = extra.some((c) => c.startsWith('font-')) ? ` ${grotesk.variable}` : ''
-  const cls = ['edito', ...extra].join(' ') + fontVars
+  const cls = ['edito', atkinson.variable, ...extra].join(' ') + fontVars
   return (
     <div className={cls} lang={lang}>
       <div className="page">

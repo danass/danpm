@@ -111,16 +111,16 @@
   @media screen and (max-width: 480px) {
 
     /* Typography adjustments */
-    h1 {
+    h1:not(.edito *) {
       font-size: 1.5rem !important;
       line-height: 1.2 !important;
     }
 
-    h2 {
+    h2:not(.edito *) {
       font-size: 1.25rem !important;
     }
 
-    h3 {
+    h3:not(.edito *) {
       font-size: 1rem !important;
     }
 
@@ -149,18 +149,18 @@
 
   /* Small devices (landscape phones, 481px to 640px) */
   @media screen and (min-width: 481px) and (max-width: 640px) {
-    h1 {
+    h1:not(.edito *) {
       font-size: 1.75rem !important;
     }
 
-    h2 {
+    h2:not(.edito *) {
       font-size: 1.375rem !important;
     }
   }
 
   /* Medium devices (tablets, 641px to 768px) */
   @media screen and (min-width: 641px) and (max-width: 768px) {
-    h1 {
+    h1:not(.edito *) {
       font-size: 2rem !important;
     }
   }

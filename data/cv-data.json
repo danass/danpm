@@ -15,7 +15,7 @@
       },
       {
         "value": "~100%",
-        "label": "Marquage anti-scam, déclencheur de l'automatisation (vs ~30%)"
+        "label": "Marquage anti-scam, déclencheur de l’automatisation (vs ~30%)"
       },
       {
         "value": "~28 j-h/an",
@@ -48,7 +48,7 @@
             "title": "Trust & Safety : automatisation anti-scam & migration vers le Core",
             "achievements": [
               {
-                "text": "Automatisation de la chaîne anti-scam (alerte, blocage, retrait des annonces), évitant près de <b>900 heures d'agent</b> en 2026, dont 760 pendant l'attaque de mai.",
+                "text": "Automatisation de la chaîne anti-scam (alerte, blocage, retrait des annonces), évitant près de <b>900 heures d’agent</b> en 2026, dont 760 pendant l’attaque de mai.",
                 "detail": "alerte"
               },
               {
@@ -56,14 +56,14 @@
                 "detail": "attaque"
               },
               {
-                "text": "Blocage des noms piégés à l'inscription (alphabets mélangés, caractères invisibles), de la discovery à la livraison : plus de 11 000 comptes en mai, <b>aucun depuis juin</b>.",
+                "text": "Blocage des noms piégés à l’inscription (alphabets mélangés, caractères invisibles), de la discovery à la livraison : plus de 11 000 comptes en mai, <b>aucun depuis juin</b>.",
                 "detail": "blocage"
               },
               {
-                "text": "Alerte des membres exposés en quelques secondes, ramenant les messages d'alerte manuels de <b>1 900 à ~55 par mois</b>.",
+                "text": "Alerte des membres exposés en quelques secondes, ramenant les messages d’alerte manuels de <b>1 900 à ~55 par mois</b>.",
                 "detail": "alertes"
               },
-              "Migration « Scammer-to-Core » du MySQL legacy vers le Core PostgreSQL, en production derrière un feature flag, sans interruption de service."
+              "Migration « Scammer-to-Core » du MySQL legacy vers le Core PostgreSQL, en production derrière un feature flag, sans interruption de service."
             ]
           },
           {
@@ -74,19 +74,19 @@
                 "detail": "fonctions"
               },
               {
-                "text": "Fin des corrections à la main dans la base : d'environ 200 demandes d'agents en 2025 à <b>0 à 3 par mois</b> depuis mars.",
+                "text": "Fin des corrections à la main dans la base : d’environ 200 demandes d’agents en 2025 à <b>0 à 3 par mois</b> depuis mars.",
                 "detail": "avant"
               },
               {
-                "text": "Satisfaction des ~200 agents portée de <b>7,4 à 8,5/10</b> entre janvier et octobre 2026 (6,2 avec l'ancien outil).",
+                "text": "Satisfaction des ~200 agents portée de <b>7,4 à 8,5/10</b> entre janvier et octobre 2026 (6,2 avec l’ancien outil).",
                 "detail": "satisfaction"
               },
               {
-                "text": "Roadmap par piliers (autonomisation, automatisation, sécurité) et trois degrés, jusqu'au traitement sans agent.",
+                "text": "Roadmap par piliers (autonomisation, automatisation, sécurité) et trois degrés, jusqu’au traitement sans agent.",
                 "detail": "piliers"
               },
               {
-                "text": "Création de l'administration des Clubs dans le back-office, permettant aux équipes de les gérer sans développeur.",
+                "text": "Création de l’administration des Clubs dans le back-office, permettant aux équipes de les gérer sans développeur.",
                 "detail": "clubs"
               },
               "Accompagnement de cinq développeurs (2 internes, 3 externes), avec un process réduit au daily et à une rétrospective toutes les six semaines."
@@ -96,38 +96,38 @@
             "title": "Resolution Center & efficacité opérationnelle du support",
             "achievements": [
               {
-                "text": "Reprise du Resolution Center (litiges, garanties de dépôt, incidents créés à l'annulation par l'hôte), maintenu à un <b>CSAT de 86 %</b>.",
+                "text": "Reprise du Resolution Center (litiges, garanties de dépôt, incidents créés à l’annulation par l’hôte), maintenu à un <b>CSAT de 86 %</b>.",
                 "detail": "litiges"
               },
               {
-                "text": "Conception du remboursement d'adhésion en une action, avec validation par un responsable, à la place de cinq étapes manuelles (9 minutes par dossier).",
+                "text": "Conception du remboursement d’adhésion en une action, avec validation par un responsable, à la place de cinq étapes manuelles (9 minutes par dossier).",
                 "detail": "remboursement"
               },
               {
-                "text": "Refonte de la recherche de remplacement après annulation (multi-filtres, contact en masse au nom de HomeExchange), visant <b>~2 500 heures d'agent</b> par an sur ~11 000 cas.",
+                "text": "Refonte de la recherche de remplacement après annulation (multi-filtres, contact en masse au nom de HomeExchange), visant <b>~2 500 heures d’agent</b> par an sur ~11 000 cas.",
                 "detail": "relogement"
               }
             ]
           },
           {
-            "title": "Granularité des rôles (RGPD) & Product Ops augmentée par l'IA",
+            "title": "Granularité des rôles (RGPD) & Product Ops augmentée par l’IA",
             "achievements": [
               {
-                "text": "Conception des droits et du journal du back-office : un rôle par agent, et pour chaque modification l'auteur, l'ancienne valeur et la nouvelle.",
+                "text": "Conception des droits et du journal du back-office : un rôle par agent, et pour chaque modification l’auteur, l’ancienne valeur et la nouvelle.",
                 "detail": "acces"
               },
               {
-                "text": "Règles d'effacement et d'anonymisation RGPD : 18 cas analysés dans le code et maquettés, des avis aux IBAN.",
+                "text": "Règles d’effacement et d’anonymisation RGPD : 18 cas analysés dans le code et maquettés, des avis aux IBAN.",
                 "detail": "effacement"
               },
-              "POC de pré-remplissage d'annonces à partir de photos et de vidéos, par extraction et scoring automatiques de keyframes.",
-              "Outillage IA de l'équipe produit : « Product OS » en production et agrégation automatique des comptes-rendus hebdomadaires."
+              "POC de pré-remplissage d’annonces à partir de photos et de vidéos, par extraction et scoring automatiques de keyframes.",
+              "Outillage IA de l’équipe produit : « Product OS » en production et agrégation automatique des comptes-rendus hebdomadaires."
             ]
           },
           {
-            "title": "Product Owner de Collection (Maisons d'exception)",
+            "title": "Product Owner de Collection (Maisons d’exception)",
             "achievements": [
-              "Refonte de la homepage Collection (badges, bannières, catégories issues de l'analyse des photos du parc), portant les maisons affichées de <b>2 500 à plus de 20 000</b>.",
+              "Refonte de la homepage Collection (badges, bannières, catégories issues de l’analyse des photos du parc), portant les maisons affichées de <b>2 500 à plus de 20 000</b>.",
               "Refonte du funnel de candidature (sauvegarde et reprise, suivi de statut, éligibilité automatisée, essai gratuit) sur ~200 candidatures par mois.",
               "Ranking et essai gratuit de 15 jours, coordonnés avec les squads Paiement et User, avec quatre développeurs et un autre PM."
             ]
@@ -136,7 +136,7 @@
             "title": "Product Ops, Opérations & Process",
             "achievements": [
               {
-                "text": "Développement de StagingWizard, ramenant la création d'un compte de test complet de <b>cinq minutes à 15 secondes</b>.",
+                "text": "Développement de StagingWizard, ramenant la création d’un compte de test complet de <b>cinq minutes à 15 secondes</b>.",
                 "detail": "wizard"
               },
               "Formulaire Slack relié à Jira pour les ~200 utilisateurs du back-office, transformant une cinquantaine de remontées en tickets tous traités."
@@ -150,8 +150,8 @@
         "period": "2022 - 2024",
         "location": "Paris",
         "achievements": [
-          "Création SaaS d'authentification/certification pour organismes de formation. Architecture MVC, API backend Next.js, bases PostgreSQL/Prisma",
-          "Features livrées : authentification des diplômes, intégration API RNCP, système d'émargement, gestion des étudiants, génération des diplômes, édition et personnalisation des diplômes. Plus de 100 diplômes émis à ce jour",
+          "Création SaaS d’authentification/certification pour organismes de formation. Architecture MVC, API backend Next.js, bases PostgreSQL/Prisma",
+          "Features livrées : authentification des diplômes, intégration API RNCP, système d’émargement, gestion des étudiants, génération des diplômes, édition et personnalisation des diplômes. Plus de 100 diplômes émis à ce jour",
           "Référencé sur data.gouv.fr : <a href=\"https://www.data.gouv.fr/dataservices/diplome-app-api-de-recherche-rncp\" target=\"_blank\" rel=\"noopener noreferrer\">API de recherche RNCP</a> et <a href=\"https://www.data.gouv.fr/reuses/diplome-app-recherche-de-titres-rncp\" target=\"_blank\" rel=\"noopener noreferrer\">Recherche de titres RNCP</a>"
         ]
       },
@@ -171,9 +171,9 @@
         "period": "2016 - 2020",
         "location": "Paris",
         "achievements": [
-          "Enseignement de cours \"Learning by Doing\" : accompagnement d'étudiants (sciences de l'éducation, biologie, master EdTech) dans des projets utilisant les outils du FabLab",
+          "Enseignement de cours \"Learning by Doing\" : accompagnement d’étudiants (sciences de l’éducation, biologie, master EdTech) dans des projets utilisant les outils du FabLab",
           "Projets réalisés avec les étudiants : conception, fabrication numérique (imprimantes 3D, découpeuses laser), électronique, programmation, usinage CNC",
-          "Création d'une interface de gestion Airtable (CRM) pour mesurer l'emprunt d'équipements, les réservations, les cours et sessions de cours"
+          "Création d’une interface de gestion Airtable (CRM) pour mesurer l’emprunt d’équipements, les réservations, les cours et sessions de cours"
         ]
       }
     ],
@@ -197,7 +197,7 @@
           "Metabase, Omni",
           "PostHog (plans de tracking, insights, surveys)",
           "Harvestr (feedback produit)",
-          "Mesure d'impact, scénarios FTE"
+          "Mesure d’impact, scénarios FTE"
         ]
       },
       {
@@ -205,7 +205,7 @@
         "skills": [
           "React, Next.js, Node.js",
           "PostgreSQL, Prisma",
-          "Design et architecture d'API",
+          "Design et architecture d’API",
           "Auth0 (rôles, provisioning)",
           "Docker (stack locale complète)",
           "AWS (S3, Athena)",
@@ -250,7 +250,7 @@
           "degree": "Design et Recherche UX/UI",
           "institution": "Ironhack, Paris",
           "period": "2024",
-          "details": "< 10% d'admis"
+          "details": "< 10% d’admis"
         },
         {
           "degree": "Diplômé avec félicitations du jury",
@@ -267,7 +267,7 @@
       ],
       "additional": [
         {
-          "degree": "Post-production et Traitement de l'image",
+          "degree": "Post-production et Traitement de l’image",
           "institution": "Les Gobelins, Paris",
           "period": "2008 - 2010",
           "details": ""
@@ -570,7 +570,7 @@
           "details": ""
         },
         {
-          "degree": "Bachelor's in Modern Literature",
+          "degree": "Bachelor’s in Modern Literature",
           "institution": "Sorbonne",
           "period": "2005 - 2008",
           "details": ""

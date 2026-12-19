@@ -20,7 +20,7 @@ const TOOLS = [
   { what: 'Traiter en masse une liste de comptes frauduleux', gain: 'utilisé pendant la vague de mai' },
   { what: 'Chiffrer les gains d’une automatisation avant de la lancer (heures, euros, scénarios)', gain: '1 page interactive' },
   { what: 'Suivre en direct la satisfaction et les demandes des agents, branché sur Slack', gain: '1 tableau de bord' },
-  { what: 'Déclencher une pull request automatique depuis un ticket étiqueté « ai-ready »', gain: 'du ticket à la PR' },
+  { what: 'Déclencher une pull request automatique depuis un ticket étiqueté « ai‑ready »', gain: 'du ticket à la PR' },
   { what: 'Mesurer l’adoption des outils IA de l’équipe produit', gain: '1 dashboard' },
 ]
 
@@ -39,7 +39,7 @@ export default function Travail() {
     <Page path="/travail">
 
       <Intro>
-        <h1>Et au quotidien, ça ressemble à ça.</h1>
+        <h1 className="ton-nom">Ce que j&rsquo;ai changé pour les agents de <span className="nom">HomeExchange</span>.</h1>
       </Intro>
 
       <Section id="travail" eyebrow="Histoires">

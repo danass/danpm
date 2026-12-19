@@ -12,7 +12,7 @@ function Ecran({ caption, lang, schema = false, children }) {
   return (
     <figure className="ecran">
       <div className="scene" role="img" aria-label={caption}>{children}</div>
-      <figcaption>{caption} <small>· {schema ? t('schéma', 'diagram') : t('maquette, noms fictifs', 'mockup, fictional names')}</small></figcaption>
+      <figcaption>{caption} <small>({schema ? t('schéma', 'diagram') : t('maquette, noms fictifs', 'mockup, fictional names')})</small></figcaption>
     </figure>
   )
 }
@@ -51,7 +51,7 @@ export function NomPiege({ lang = 'fr' }) {
     <Lettres
       letters={mot}
       ariaLabel={t('Le mot Verification, avec un e cyrillique et un caractère invisible', 'The word Verification, with a Cyrillic e and an invisible character')}
-      caption={t('Un nom piégé. À l’œil il se lit « Verification » ; une recherche de texte ne le trouve pas.', 'A booby-trapped name. The eye reads “Verification”; a text search does not find it.')}
+      caption={t('Un nom piégé. À l’œil il se lit « Verification » ; une recherche de texte ne le trouve pas.', 'A booby-trapped name. The eye reads “Verification”; a text search does not find it.')}
     />
   )
 }
@@ -118,10 +118,10 @@ export function Mandat({ lang = 'fr' }) {
         <div className="c-ligne"><span>{t('Changer l’email', 'Change the email')}</span><Puce ton="att">{t('demande à Léa', 'asks Léa')}</Puce></div>
       </Carte>
       <Carte titre={t('Journal', 'Log')}>
-        <div className="c-ligne"><span>10:02 · {t('3 hôtes contactés', '3 hosts contacted')}</span><Puce>agent</Puce></div>
-        <div className="c-ligne"><span>10:14 · {t('paiement proposé', 'payment proposed')}</span><Puce>agent</Puce></div>
-        <div className="c-ligne"><span>10:15 · {t('paiement confirmé', 'payment confirmed')}</span><Puce ton="ok">Léa</Puce></div>
-        <div className="c-ligne"><span>10:40 · {t('nouvel email refusé', 'new email refused')}</span><Puce ton="non">agent</Puce></div>
+        <div className="c-ligne"><span>10:02&ensp;{t('3 hôtes contactés', '3 hosts contacted')}</span><Puce>agent</Puce></div>
+        <div className="c-ligne"><span>10:14&ensp;{t('paiement proposé', 'payment proposed')}</span><Puce>agent</Puce></div>
+        <div className="c-ligne"><span>10:15&ensp;{t('paiement confirmé', 'payment confirmed')}</span><Puce ton="ok">Léa</Puce></div>
+        <div className="c-ligne"><span>10:40&ensp;{t('nouvel email refusé', 'new email refused')}</span><Puce ton="non">agent</Puce></div>
       </Carte>
     </Ecran>
   )
@@ -226,8 +226,8 @@ export function Trajets({ lang = 'fr' }) {
   )
 }
 
-// Fonctions livrées en 2026, après la reprise. Source : « Nouveau BO : ce qui
-// change » (24/11/2026), lignes livrées en 2026 seulement, pas la migration.
+// Fonctions livrées en 2026, après la reprise. Source : « Nouveau BO : ce qui
+// change » (24/11/2026), lignes livrées en 2026 seulement, pas la migration.
 export function Fonctions({ lang = 'fr' }) {
   const t = tr(lang)
   const G = [
@@ -302,7 +302,7 @@ export function Caution({ lang = 'fr' }) {
       <Carte titre={t('Capturer la caution', 'Capture the deposit')} sous={t('Dégât accidentel, 2e tentative', 'Accidental damage, attempt 2')}>
         <div className="c-note alerte">{t('Visa •••• 4242 : fonds insuffisants', 'Visa •••• 4242: insufficient funds')}</div>
         <div className="c-choix">PayPal</div>
-        <Boutons non={t('Fermer', 'Close')} oui={t(`Relancer · ${m}`, `Retry · ${m}`)} />
+        <Boutons non={t('Fermer', 'Close')} oui={t(`Relancer ${m}`, `Retry ${m}`)} />
       </Carte>
       <Carte titre={t('Historique', 'History')}>
         <div className="c-ligne"><span><b>PayPal</b><small>14:32</small></span><span className="c-fin">{m} <Puce ton="ok">{t('Réussi', 'Succeeded')}</Puce></span></div>
@@ -331,9 +331,9 @@ export function TriHotes({ lang = 'fr' }) {
   return (
     <Ecran lang={lang} caption={t('L’agent choisit les critères et leur ordre, puis contacte jusqu’à 50 hôtes à la fois.', 'The agent picks the criteria and their order, then contacts up to 50 hosts at once.')}>
       <Carte className="large">
-        <div className="puces">{ordre.map((o, i) => <Puce key={o} ton="ok">{i + 1} · {o}</Puce>)}<Puce>{t('Capacité', 'Capacity')}</Puce></div>
+        <div className="puces">{ordre.map((o, i) => <Puce key={o} ton="ok">{i + 1}. {o}</Puce>)}<Puce>{t('Capacité', 'Capacity')}</Puce></div>
         {[['Villa Sofia', 41, t('vue aujourd’hui', 'seen today'), 11], ['Casa Miguel', 47, t('vue hier', 'seen yesterday'), 11], ['Quinta Alta', 49, t('vue il y a 9 jours', 'seen 9 days ago'), 8]].map(([n, km, vu, nuits], i) => (
-          <div className="c-ligne hote" key={n}><span><b>{n}</b><small>{km} km · {vu}</small></span>
+          <div className="c-ligne hote" key={n}><span><b>{n}</b><small>{km} km, {vu}</small></span>
             <span className="nuits">{Array.from({ length: 11 }, (_, k) => <i key={k} className={k < nuits ? 'libre' : ''} />)}</span>
             <Puce ton={i < 2 ? 'ok' : ''}>{nuits}/11 {t('nuits', 'nights')}</Puce></div>
         ))}
@@ -359,7 +359,7 @@ export function Journal({ lang = 'fr' }) {
   return (
     <Ecran lang={lang} caption={t('Une ligne par champ modifié, avec l’ancienne valeur et la nouvelle.', 'One line per changed field, with the old value and the new one.')}>
       <Carte className="large">
-        {L.map(([h, n, c, a, b]) => <div className="c-ligne" key={h}><span><b>{n}</b><small>{h} · {c}</small></span><span className="c-fin"><Puce ton="non">{a}</Puce><span>→</span><Puce ton="ok">{b}</Puce></span></div>)}
+        {L.map(([h, n, c, a, b]) => <div className="c-ligne" key={h}><span><b>{n}</b><small>{h}, {c}</small></span><span className="c-fin"><Puce ton="non">{a}</Puce><span>→</span><Puce ton="ok">{b}</Puce></span></div>)}
       </Carte>
     </Ecran>
   )

@@ -33,7 +33,7 @@ export default function Effacement() {
       <AvisTroisEtats lang="fr" />
 
       <p>
-        La règle que j&rsquo;en ai tirée : on supprime ce que seul le membre voyait, on anonymise ce que d&rsquo;autres voient ou ce qu&rsquo;un paiement oblige à garder. L&rsquo;avis reste, son auteur devient « Compte expiré ».
+        La règle que j&rsquo;en ai tirée : on supprime ce que seul le membre voyait, on anonymise ce que d&rsquo;autres voient ou ce qu&rsquo;un paiement oblige à garder. L&rsquo;avis reste, son auteur devient « Compte expiré ».
       </p>
 
       <Facts items={CAS} />
