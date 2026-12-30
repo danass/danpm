@@ -89,6 +89,7 @@
                 "text": "Création de l’administration des Clubs dans le back-office, permettant aux équipes de les gérer sans développeur.",
                 "detail": "clubs"
               },
+              "Inventaire des endpoints du back-office et suivi de leur migration, de l’API legacy vers le Core.",
               "Accompagnement de cinq développeurs (2 internes, 3 externes), avec un process réduit au daily et à une rétrospective toutes les six semaines."
             ]
           },
@@ -106,7 +107,8 @@
               {
                 "text": "Refonte de la recherche de remplacement après annulation (multi-filtres, contact en masse au nom de HomeExchange), d’abord prototypée avec Claude sur les vraies maisons, visant <b>~2 500 heures d’agent</b> par an sur ~11 000 cas.",
                 "detail": "relogement"
-              }
+              },
+              "Cadrage du contrat d’API de la recherche de remplacement (filtres, tris, paramètres), à partir d’un prototype qui réunit recherche et calendriers dans un seul endpoint."
             ]
           },
           {
@@ -122,6 +124,7 @@
               },
               "POC de pré-remplissage d’annonces à partir de photos et de vidéos, par extraction et scoring automatiques de keyframes.",
               "Agrégation automatique des comptes-rendus hebdomadaires de l’équipe produit avec l’IA.",
+              "Mesure du temps passé par dossier, en croisant les données de Zendesk, PostHog et Metabase, interrogés par API avec Claude.",
               "Création d’une skill Claude qui interroge la base de données en SQL, pour vérifier chaque chiffre avant qu’il entre dans un ticket.",
               "Création d’une skill Claude qui lance l’enquête de satisfaction dans le back-office, avec la même question à chaque vague pour comparer les notes."
             ]
@@ -154,7 +157,7 @@
         "achievements": [
           "Création SaaS d’authentification/certification pour organismes de formation. Architecture MVC, API backend Next.js, bases PostgreSQL/Prisma",
           "Features livrées : authentification des diplômes, intégration API RNCP, système d’émargement, gestion des étudiants, génération des diplômes, édition et personnalisation des diplômes. Plus de 100 diplômes émis à ce jour",
-          "Référencé sur data.gouv.fr : <a href=\"https://www.data.gouv.fr/dataservices/diplome-app-api-de-recherche-rncp\" target=\"_blank\" rel=\"noopener noreferrer\">API de recherche RNCP</a> et <a href=\"https://www.data.gouv.fr/reuses/diplome-app-recherche-de-titres-rncp\" target=\"_blank\" rel=\"noopener noreferrer\">Recherche de titres RNCP</a>"
+          "Conception d’une <a href=\"https://www.data.gouv.fr/dataservices/diplome-app-api-de-recherche-rncp\" target=\"_blank\" rel=\"noopener noreferrer\">API publique de recherche de certifications RNCP</a>, en libre accès sans clé, documentée en OpenAPI et référencée sur data.gouv.fr, avec sa <a href=\"https://www.data.gouv.fr/reuses/diplome-app-recherche-de-titres-rncp\" target=\"_blank\" rel=\"noopener noreferrer\">réutilisation</a>"
         ]
       },
       {
@@ -402,6 +405,7 @@
                 "text": "Built Clubs administration into the back-office, letting teams manage clubs without going through a developer.",
                 "detail": "clubs"
               },
+              "Mapped the back-office endpoints and tracked their migration from the legacy API to Core.",
               "Supported five developers (2 in-house, 3 external), with process cut to a daily and a retrospective every six weeks."
             ]
           },
@@ -419,7 +423,8 @@
               {
                 "text": "Redesigned replacement search after cancellation (multi-filter, bulk outreach under the HomeExchange name), first prototyped with Claude on real homes, targeting <b>~2,500 agent hours</b> a year across ~11,000 cases.",
                 "detail": "relogement"
-              }
+              },
+              "Scoped the API contract for replacement search (filters, sorting, parameters), from a prototype that combines search and calendars in a single endpoint."
             ]
           },
           {
@@ -435,6 +440,7 @@
               },
               "Proof of concept pre-filling listings from photos and videos, through automatic keyframe extraction and scoring.",
               "Automatic aggregation of the product team’s weekly reports with AI.",
+              "Measured handling time per case by cross-referencing Zendesk, PostHog and Metabase data, queried through their APIs with Claude.",
               "Built a Claude skill that queries the database in SQL, to check every figure before it goes into a ticket.",
               "Built a Claude skill that launches the back-office satisfaction survey, with the same question in every wave so scores can be compared."
             ]
@@ -467,7 +473,7 @@
         "achievements": [
           "Created authentication/certification SaaS for training organizations. MVC architecture, Next.js backend API, PostgreSQL/Prisma databases",
           "Features delivered: diploma authentication, RNCP API integration, attendance system, student management, diploma generation and customization. 100+ diplomas issued to date",
-          "Listed on data.gouv.fr (French open data portal): <a href=\"https://www.data.gouv.fr/dataservices/diplome-app-api-de-recherche-rncp\" target=\"_blank\" rel=\"noopener noreferrer\">RNCP search API</a> and <a href=\"https://www.data.gouv.fr/reuses/diplome-app-recherche-de-titres-rncp\" target=\"_blank\" rel=\"noopener noreferrer\">RNCP title search reuse</a>"
+          "Designed a <a href=\"https://www.data.gouv.fr/dataservices/diplome-app-api-de-recherche-rncp\" target=\"_blank\" rel=\"noopener noreferrer\">public search API for French RNCP certifications</a>, open access with no key, documented in OpenAPI and listed on data.gouv.fr, with its <a href=\"https://www.data.gouv.fr/reuses/diplome-app-recherche-de-titres-rncp\" target=\"_blank\" rel=\"noopener noreferrer\">reuse</a>"
         ]
       },
       {

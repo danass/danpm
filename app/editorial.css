@@ -256,18 +256,18 @@
   /* PDF du CV : une hiérarchie à quatre niveaux (section, expérience,
      sous-section, puce), un seul filet par expérience, pas de filet entre
      les puces. Les variantes d'écran (marge de 128 px) sont neutralisées. */
-  .edito section, .edito section[class*="v-sans-filet"] { margin-top: 15px !important; padding-top: 0; }
+  .edito section, .edito section[class*="v-sans-filet"] { margin-top: 12px !important; padding-top: 0; }
   .edito .eyebrow { break-after: avoid; }
   .edito footer { display: none !important; }
   .edito .cv-summary { margin-top: 14px; font-size: 12px; }
   /* !important et sélecteurs article.* : globals.css (ancien CV) force
      `article, article > div { margin: 0 !important; padding: 0 !important }`. */
-  .edito article.cv-exp { margin-top: 14px !important; padding-top: 10px !important; border-top: 1px solid var(--line); }
+  .edito article.cv-exp { margin-top: 11px !important; padding-top: 8px !important; border-top: 1px solid var(--line); }
   .edito article.cv-exp:first-of-type { margin-top: 10px !important; }
   .edito .cv-exp-top h3 { font-size: 14px; }
   .edito .cv-exp-top .pos { font-size: 11px; color: var(--mut); margin-top: 1px; }
   .edito .cv-exp-top .when { font-size: 9.5px; line-height: 1.45; }
-  .edito article > .cv-sub { margin-top: 12px !important; padding-top: 0 !important; border-top: none; break-inside: avoid; }
+  .edito article > .cv-sub { margin-top: 9px !important; padding-top: 0 !important; border-top: none; break-inside: avoid; }
   .edito .cv-exp-top { break-after: avoid; }
   /* Une expérience courte ne se coupe pas entre deux pages. La première
      (HomeExchange) dépasse une page : elle reste sécable. */
@@ -275,8 +275,8 @@
   .edito .cv-sub h4 { font-size: 11.5px; margin-bottom: 2px; }
   .edito ul.cv-ach { margin-top: 3px !important; }
   .edito .cv-ach li {
-    position: relative; border-bottom: none; padding: 1.5px 0 1.5px 11px;
-    font-size: 10.5px; line-height: 1.45;
+    position: relative; border-bottom: none; padding: 1px 0 1px 11px;
+    font-size: 10.5px; line-height: 1.4;
   }
   .edito .cv-ach li::before { content: "–"; position: absolute; left: 0; color: var(--mut); }
   .edito .cv-skillrow { padding: 2px 0; border-bottom: none; break-inside: avoid; }
