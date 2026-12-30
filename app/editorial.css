@@ -275,8 +275,8 @@
   .edito .cv-sub h4 { font-size: 11.5px; margin-bottom: 2px; }
   .edito ul.cv-ach { margin-top: 3px !important; }
   .edito .cv-ach li {
-    position: relative; border-bottom: none; padding: 1px 0 1px 11px;
-    font-size: 10.5px; line-height: 1.4;
+    position: relative; border-bottom: none; padding: 0.75px 0 0.75px 11px;
+    font-size: 10.5px; line-height: 1.35;
   }
   .edito .cv-ach li::before { content: "–"; position: absolute; left: 0; color: var(--mut); }
   .edito .cv-skillrow { padding: 2px 0; border-bottom: none; break-inside: avoid; }

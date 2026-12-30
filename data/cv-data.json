@@ -124,6 +124,7 @@
               },
               "POC de pré-remplissage d’annonces à partir de photos et de vidéos, par extraction et scoring automatiques de keyframes.",
               "Agrégation automatique des comptes-rendus hebdomadaires de l’équipe produit avec l’IA.",
+              "Investigation de bugs avec Claude, du signalement à la cause, en croisant code, logs, SQL, replays PostHog et tickets Zendesk : agents déconnectés en plein travail, tickets créés en double, échanges bloqués.",
               "Mesure du temps passé par dossier, en croisant les données de Zendesk, PostHog et Metabase, interrogés par API avec Claude.",
               "Création d’une skill Claude qui interroge la base de données en SQL, pour vérifier chaque chiffre avant qu’il entre dans un ticket.",
               "Création d’une skill Claude qui lance l’enquête de satisfaction dans le back-office, avec la même question à chaque vague pour comparer les notes."
@@ -440,6 +441,7 @@
               },
               "Proof of concept pre-filling listings from photos and videos, through automatic keyframe extraction and scoring.",
               "Automatic aggregation of the product team’s weekly reports with AI.",
+              "Investigated bugs with Claude, from report to root cause, by cross-referencing code, logs, SQL, PostHog replays and Zendesk tickets: agents logged out mid-work, duplicate tickets, stuck exchanges.",
               "Measured handling time per case by cross-referencing Zendesk, PostHog and Metabase data, queried through their APIs with Claude.",
               "Built a Claude skill that queries the database in SQL, to check every figure before it goes into a ticket.",
               "Built a Claude skill that launches the back-office satisfaction survey, with the same question in every wave so scores can be compared."
