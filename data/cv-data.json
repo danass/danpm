@@ -104,7 +104,7 @@
                 "detail": "remboursement"
               },
               {
-                "text": "Refonte de la recherche de remplacement après annulation (multi-filtres, contact en masse au nom de HomeExchange), visant <b>~2 500 heures d’agent</b> par an sur ~11 000 cas.",
+                "text": "Refonte de la recherche de remplacement après annulation (multi-filtres, contact en masse au nom de HomeExchange), d’abord prototypée avec Claude sur les vraies maisons, visant <b>~2 500 heures d’agent</b> par an sur ~11 000 cas.",
                 "detail": "relogement"
               }
             ]
@@ -121,7 +121,9 @@
                 "detail": "effacement"
               },
               "POC de pré-remplissage d’annonces à partir de photos et de vidéos, par extraction et scoring automatiques de keyframes.",
-              "Agrégation automatique des comptes-rendus hebdomadaires de l’équipe produit avec l’IA."
+              "Agrégation automatique des comptes-rendus hebdomadaires de l’équipe produit avec l’IA.",
+              "Création d’une skill Claude qui interroge la base de données en SQL, pour vérifier chaque chiffre avant qu’il entre dans un ticket.",
+              "Création d’une skill Claude qui lance l’enquête de satisfaction dans le back-office, avec la même question à chaque vague pour comparer les notes."
             ]
           },
           {
@@ -415,7 +417,7 @@
                 "detail": "remboursement"
               },
               {
-                "text": "Redesigned replacement search after cancellation (multi-filter, bulk outreach under the HomeExchange name), targeting <b>~2,500 agent hours</b> a year across ~11,000 cases.",
+                "text": "Redesigned replacement search after cancellation (multi-filter, bulk outreach under the HomeExchange name), first prototyped with Claude on real homes, targeting <b>~2,500 agent hours</b> a year across ~11,000 cases.",
                 "detail": "relogement"
               }
             ]
@@ -432,7 +434,9 @@
                 "detail": "effacement"
               },
               "Proof of concept pre-filling listings from photos and videos, through automatic keyframe extraction and scoring.",
-              "Automatic aggregation of the product team’s weekly reports with AI."
+              "Automatic aggregation of the product team’s weekly reports with AI.",
+              "Built a Claude skill that queries the database in SQL, to check every figure before it goes into a ticket.",
+              "Built a Claude skill that launches the back-office satisfaction survey, with the same question in every wave so scores can be compared."
             ]
           },
           {
