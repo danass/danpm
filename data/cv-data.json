@@ -136,7 +136,7 @@
             "title": "Product Ops, Opérations & Process",
             "achievements": [
               {
-                "text": "Développement de StagingWizard, ramenant la création d’un compte de test complet de <b>cinq minutes à 15 secondes</b>.",
+                "text": "Création de StagingWizard, un orchestrateur d’appels API qui automatise la création de comptes de test (inscription, logement, photos, abonnement, échange), puis portage en skill Claude.",
                 "detail": "wizard"
               },
               "Formulaire Slack relié à Jira pour les ~200 utilisateurs du back-office, transformant une cinquantaine de remontées en tickets tous traités."
@@ -447,7 +447,7 @@
             "title": "Product Ops, Operations & Process",
             "achievements": [
               {
-                "text": "Built StagingWizard, cutting creation of a complete test account from <b>five minutes to 15 seconds</b>.",
+                "text": "Built StagingWizard, an API orchestrator that automates test account creation (sign-up, home, photos, subscription, exchange), then ported it to a Claude skill.",
                 "detail": "wizard"
               },
               "Slack form wired into Jira for the ~200 back-office users, turning around fifty field reports into tickets, every one handled."

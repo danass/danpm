@@ -269,6 +269,9 @@
   .edito .cv-exp-top .when { font-size: 9.5px; line-height: 1.45; }
   .edito article > .cv-sub { margin-top: 12px !important; padding-top: 0 !important; border-top: none; break-inside: avoid; }
   .edito .cv-exp-top { break-after: avoid; }
+  /* Une expérience courte ne se coupe pas entre deux pages. La première
+     (HomeExchange) dépasse une page : elle reste sécable. */
+  .edito article.cv-exp:not(:first-of-type) { break-inside: avoid !important; }
   .edito .cv-sub h4 { font-size: 11.5px; margin-bottom: 2px; }
   .edito ul.cv-ach { margin-top: 3px !important; }
   .edito .cv-ach li {
