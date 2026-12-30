@@ -60,11 +60,9 @@ export default function Travail() {
           </p>
           <p>
             Chaque vendredi, un compte-rendu reconstitue ce que l&rsquo;équipe a livré dans
-            la semaine : bugs, demandes, décisions, incidents. Il est généré par un système
-            que j&rsquo;ai construit : des agents Claude Code, un par étape du process
-            produit (cadrage, idéation, spec, ticket, plan de tracking, revue de code), qui
-            compilent nos conversations, nos tickets, notre code et les transcriptions de
-            réunions en un document daté. Un sujet ouvert y revient de semaine en semaine,
+            la semaine : bugs, demandes, décisions, incidents. Il part
+            de nos conversations, de nos tickets, de notre code et des transcriptions de
+            réunions. Un sujet ouvert y revient de semaine en semaine,
             jusqu&rsquo;à sa résolution. Les histoires de cette page en sortent.
           </p>
           <p>
